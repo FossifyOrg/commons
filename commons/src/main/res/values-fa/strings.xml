@@ -535,4 +535,23 @@
     <string name="edit_contact">ویرایش مخاطب</string>
     <string name="on_contact_click">با کلیک بر روی مخاطب</string>
     <string name="vibrate_on_button_press">لرزش با فشردن دکمه</string>
+    <plurals name="files_saved">
+        <item quantity="one">پرونده با موفقیت ذخیره شد</item>
+        <item quantity="other">پرونده ها با موفقیت ذخیره شدند</item>
+    </plurals>
+    <string name="no_email_client_found">هیچ کار خواه ایمیلی یافت نشد</string>
+    <string name="notifications">اعلان ها</string>
+    <string name="no_phone_call_permission">برنامه دسترسی مورد نیاز برای برقراری تماس تلفنی را ندارد؛ لطفا از طریق تنظیمات دستگاه،مجوز لازم را اعطاء کنید.</string>
+    <string name="value_cannot_be_empty">مقدار نمی تواند خالی باشد</string>
+    <string name="app_corrupt">برنامه آسیب دیده است :(</string>
+    <string name="scanning">در حال بررسی…</string>
+    <string name="block_confirmation">آیا از مسدود کردن شماره زیر اطمینان دارید؟ \"%s\"</string>
+    <string name="block_unknown_calls">مسدود کردن تماس ها از شماره تلفن هایی که در لیست مخاطبین نیستند</string>
+    <string name="block_hidden_calls">مسدود کردن تماس ها از شماره های پنهان</string>
+    <string name="block_unknown_messages">مسدود کردن پیامک ها از شماره تلفن هایی که در لیست مخاطبین وجود ندارند</string>
+    <string name="block_hidden_messages">مسدود کردن پیام ها از شماره های مخفی</string>
+    <string name="add_blocked_number_helper_text">یک پیش شماره یا الگوی عددی (مانند 9850003107526+ یا Filimo) وارد کنید تا تمام تماس ها و پیام های از شماره هایی که با الگوی وارد شده تطابق دارند،مسدود شوند</string>
+    <string name="must_make_default_dialer">شما باید این برنامه را به عنوان شماره گیر پیش فرض دستگاه انتخاب کنید تا بتوانید از امکانات مسدود کننده تماس استفاده کنید.</string>
+    <string name="unblock_contact">رفع مسدودی مخاطب</string>
+    <string name="unblock_contact_fail">نمی توان مخاطب موردنظر را از لیست شماره های مسدود شده خارج کرد</string>
 </resources>
