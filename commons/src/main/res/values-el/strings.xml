@@ -71,7 +71,7 @@
     <string name="record_audio">Εγγραφή ήχου</string>
     <string name="record_video">Εγγραφή βίντεο</string>
     <string name="updating">Ενημέρωση…</string>
-    <string name="phone_storage">Αποθηκευτικός χώρος Τηλεφώνου</string>
+    <string name="phone_storage">Αποθηκευτικός χώρος συσκευής</string>
     <string name="phone_storage_hidden">Μνήμη τηλεφώνου (κρυφή από άλλες εφαρμογές)</string>
     <string name="audio">Ήχος</string>
     <string name="scanning">Σάρωση…</string>
@@ -328,7 +328,9 @@
     <string name="cannot_be_undone">Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</string>
     <string name="save_before_closing">Έχετε αλλαγές που δεν έχουν αποθηκευτεί. Αποθήκευση πριν από την έξοδο?</string>
     <string name="global_theme_success">Τα χρώματα ενημερώθηκαν με επιτυχία. Ένα νέο θέμα που ονομάζεται \"Κοινόχρηστο\" έχει προστεθεί, παρακαλούμε να χρησιμοποιήστε το για την ενημέρωση των χρωμάτων όλων των εφαρμ. στο μέλλον.</string>
-    <string name="purchase_thank_you"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Παρακαλώ αγοράστε την <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> για να ξεκλειδώσετε αυτή τη λειτουργία για να υποστηρίξετε την ανάπτυξη. Ευχαριστώ!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="purchase_thank_you"><![CDATA[
+            Παρακαλούμε αγοράστε το <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> για να χρησιμοποιήσετε αυτή τη λειτουργία και να υποστηρίξετε την ανάπτυξη. Σας ευχαριστούμε! 
+            ]]></string>
     <string name="light_theme">Φωτεινό</string>
     <string name="dark_theme">Σκοτεινό</string>
     <string name="auto_theme">Αυτόματο</string>
@@ -357,7 +359,7 @@
     <string name="stop_showing_hidden">Απόκρυψη κρυφών πολυμέσων</string>
     <string name="allow_access_more_media">Αποδοχή πρόσβασης σε περισσότερα πολυμέσα</string>
     <string name="maximum_share_reached">Δεν μπορείτε να κοινοποιήσετε τόσο μεγάλο περιεχόμενο ταυτόχρονα</string>
-    <string name="empty_and_disable_recycle_bin">Άδειασμα και απενεργοποίηση του Κάδου Ανακύκλωσης</string>
+    <string name="empty_and_disable_recycle_bin">Άδειασμα και απενεργοποίηση του κάδου ανακύκλωσης</string>
     <string name="undo">Αναίρεση</string>
     <string name="redo">Επανάληψη</string>
     <string name="print">Εκτύπωση</string>
@@ -465,8 +467,8 @@
     <string name="hours_letter">%dω</string>
     <string name="week_number_short">εβδ.</string>
     <plurals name="seconds">
-        <item quantity="one">%d δευτ.</item>
-        <item quantity="other">%d δευτ.</item>
+        <item quantity="one">%d δευτερόλεπτο</item>
+        <item quantity="other">%d δευτερόλεπτα</item>
     </plurals>
     <plurals name="minutes">
         <item quantity="one">%d λεπτό</item>
@@ -493,8 +495,8 @@
         <item quantity="other">%d χρόνια</item>
     </plurals>
     <plurals name="in_seconds">
-        <item quantity="one">σε %d δευτ.</item>
-        <item quantity="other">σε %d δευτ.</item>
+        <item quantity="one">σε %d δευτερόλεπτο</item>
+        <item quantity="other">σε %d δευτερόλεπτα</item>
     </plurals>
     <plurals name="in_minutes">
         <item quantity="one">σε %d λεπτό</item>
@@ -521,8 +523,8 @@
         <item quantity="other">%d έτη</item>
     </plurals>
     <plurals name="seconds_before">
-        <item quantity="one">%d δευτ. πρίν</item>
-        <item quantity="other">%d δευτ. πρίν</item>
+        <item quantity="one">%d δευτερόλεπτο πρίν</item>
+        <item quantity="other">%d δευτερόλεπτα πρίν</item>
     </plurals>
     <plurals name="minutes_before">
         <item quantity="one">%d λεπτό πρίν</item>
@@ -549,8 +551,8 @@
         <item quantity="other">%d έτη πρίν</item>
     </plurals>
     <plurals name="by_seconds">
-        <item quantity="one">αναβολή %d δευτ.</item>
-        <item quantity="other">αναβολή %d δευτ.</item>
+        <item quantity="one">%d δευτερόλεπτο</item>
+        <item quantity="other">%d δευτερόλεπτα</item>
     </plurals>
     <plurals name="by_minutes">
         <item quantity="one">αναβολή %d λεπτό</item>
@@ -624,9 +626,9 @@
     <string name="use_same_snooze">Χρήση πάντα του ίδιου χρόνου αναβολής</string>
     <string name="snooze_time">Χρόνος αναβολής</string>
     <string name="vibrate_on_button_press">Δόνηση κατά το πάτημα του κουμπιού</string>
-    <string name="move_items_into_recycle_bin">Μετακινήστε τα αντικείμενα στον Κάδο Ανακύκλωσης αντί για διαγραφή</string>
+    <string name="move_items_into_recycle_bin">Μετακίνηση διαγραμμένων στοιχείων στον κάδο ανακύκλωσης</string>
     <string name="recycle_bin_cleaning_interval">Περίοδος καθαρισμού Κάδου ανακύκλωσης</string>
-    <string name="empty_recycle_bin">Άδειασμα του Κάδου Ανακύκλωσης</string>
+    <string name="empty_recycle_bin">Άδειασμα του Κάδου ανακύκλωσης</string>
     <string name="force_portrait_mode">Εξαναγκασμός σε Πορτρέτο</string>
     <string name="export_settings">Εξαγωγή ρυθμίσεων</string>
     <string name="import_settings">Εισαγωγή ρυθμίσεων</string>
@@ -639,7 +641,7 @@
     <string name="security">Ασφάλεια</string>
     <string name="scrolling">Κύλιση</string>
     <string name="file_operations">Λειτουργίες αρχείων</string>
-    <string name="recycle_bin">Κάδος Ανακύκλωσης</string>
+    <string name="recycle_bin">Κάδος ανακύκλωσης</string>
     <string name="saving_label">Εξοικονόμηση</string>
     <string name="startup">Εκκίνηση</string>
     <string name="text">Κείμενο</string>
@@ -669,18 +671,18 @@
     <string name="restore_this_file">Επαναφορά αυτού του αρχείου</string>
     <string name="restore_selected_files">Επαναφορά επιλεγμένων αρχείων</string>
     <string name="restore_all_files">Επαναφορά όλων των αρχείων</string>
-    <string name="recycle_bin_emptied">Ο Κάδος Ανακύκλωσης άδειασε επιτυχώς</string>
+    <string name="recycle_bin_emptied">Ο Κάδος ανακύκλωσης άδειασε επιτυχώς</string>
     <string name="files_restored_successfully">Τα αρχεία επαναφέρθηκαν επιτυχώς</string>
-    <string name="empty_recycle_bin_confirmation">Σίγουρα θέλετε να αδειάσετε τον Κάδο Ανακύκλωσης; Τα αρχεία θα χαθούν οριστικά.</string>
-    <string name="recycle_bin_empty">Ο Κάδος Ανακύκλωσης είναι άδειος</string>
-    <string name="moving_recycle_bin_items_disabled">Η μετακίνηση στον Κάδο είναι ανενεργή, χρησιμοποιείστε την Επαναφορά</string>
-    <string name="show_the_recycle_bin">Εμφάνιση Κάδου Ανακύκλωσης</string>
-    <string name="hide_the_recycle_bin">Απόκρυψη Κάδου Ανακύκλωσης</string>
-    <string name="open_the_recycle_bin">Άνοιγμα Κάδου Ανακύκλωσης</string>
-    <string name="skip_the_recycle_bin">Παράκαμψη Κάδου, διαγραφή αρχείων απευθείας</string>
+    <string name="empty_recycle_bin_confirmation">Είστε σίγουροι ότι θέλετε να αδειάσετε τον κάδο ανακύκλωσης; Τα αρχεία θα χαθούν οριστικά.</string>
+    <string name="recycle_bin_empty">Ο κάδος ανακύκλωσης είναι άδειος</string>
+    <string name="moving_recycle_bin_items_disabled">Η μετακίνηση στοιχείων από τον κάδο ανακύκλωσης είναι απενεργοποιημένη. Παρακαλούμε χρησιμοποιήστε την επιλογή «Επαναφορά».</string>
+    <string name="show_the_recycle_bin">Εμφάνιση Κάδου ανακύκλωσης</string>
+    <string name="hide_the_recycle_bin">Απόκρυψη Κάδου ανακύκλωσης</string>
+    <string name="open_the_recycle_bin">Άνοιγμα Κάδου ανακύκλωσης</string>
+    <string name="skip_the_recycle_bin">Παράκαμψη κάδου ανακύκλωσης, απευθείας διαγραφή αρχείων</string>
     <plurals name="moving_items_into_bin">
-        <item quantity="one">Μετακινήθηκε %d στοιχείο στον Κάδο</item>
-        <item quantity="other">Μετακινήθηκαν %d στοιχεία στον Κάδο</item>
+        <item quantity="one">Μετακίνηση %d στοιχείου στον κάδο ανακύκλωσης</item>
+        <item quantity="other">Μετακίνηση %d στοιχείων στον κάδο ανακύκλωσης</item>
     </plurals>
     <string name="importing">Εισαγωγή…</string>
     <string name="exporting">Εξαγωγή…</string>
@@ -831,7 +833,7 @@
     <string name="faq_4_title_commons">Δεν μου αρέσουν τα χρώματα του Γραφικού στοιχείου, μπορώ να τα αλλάξω;</string>
     <string name="faq_4_text_commons">Ναι, καθώς σύρετε ένα γραφικό στοιχείο στην αρχική οθόνη σας, εμφανίζεται μια οθόνη διαμόρφωσης Γραφικού στοιχείου. Θα δείτε έγχρωμα τετράγωνα στην κάτω αριστερή γωνία, απλά πατήστε τα για να επιλέξετε ένα νέο χρώμα. Μπορείτε να χρησιμοποιήσετε το ρυθμιστικό για να ρυθμίσετε το alpha επίσης.</string>
     <string name="faq_5_title_commons">Μπορώ να επαναφέρω με κάποιο τρόπο τα διαγραμμένα αρχεία;</string>
-    <string name="faq_5_text_commons">Αν όντως διαγράφηκαν, δεν μπορείτε. Ωστόσο, υπάρχει ενεργοποιημένος από προεπιλογή ο Κάδος ανακύκλωσης, αυτό σημαίνει, οτι τα αρχεία μετακινούνται στον Κάδο αντί για διαγραφή.</string>
+    <string name="faq_5_text_commons">Αν διαγράφηκαν πραγματικά, δεν μπορείτε να τα ανακτήσετε. Ωστόσο, ο κάδος ανακύκλωσης είναι ενεργοποιημένος από προεπιλογή και μετακινεί τα αρχεία σε αυτόν, αντί να τα διαγράφει αμέσως.</string>
     <string name="faq_6_title_commons">Το εικονίδιο εκκίνησης εφαρμογών εξαφανίστηκε. Τι μπορώ να κάνω?</string>
     <string name="faq_7_title_commons">Τα χρήματα αφαιρέθηκαν από τον τραπεζικό μου λογαριασμό, αλλά δεν μπορώ να κατεβάσω την εφαρμογή. Τι μπορώ να κάνω?</string>
     <string name="faq_7_text_commons">Οι πληρωμές διαχειρίζονται πλήρως από την Google, το σύστημα της δυσλειτουργεί περιστασιακά. Απλώς καθαρίστε την προσωρινή μνήμη εφαρμογών του Google Play, επανεκκινήστε τη συσκευή σας, και προσπαθήστε ξανά να την κατεβάσετε.</string>
@@ -884,7 +886,7 @@
     <string name="cryptocurrency">Κρυπτονομίσματα</string>
     <string name="invalid_font_file">Μη έγκυρο αρχείο γραμματοσειράς</string>
     <string name="select_font_file">Επιλογή αρχείου γραμματοσειράς…</string>
-    <string name="font_monospace">Monospace</string>
+    <string name="font_monospace">Σταθερό πλάτος κενού μεταξύ χαρακτήρων</string>
     <string name="app_font">Γραμματοσειρά εφαρμογής</string>
     <string name="font">Γραμματοσειρά</string>
     <plurals name="files_saved">
@@ -897,4 +899,108 @@
     <string name="call_contact">Κλήση επαφής</string>
     <string name="view_contact">Εμφάνιση λεπτομερειών επαφής</string>
     <string name="donation_prompt">Αν σας αρέσει αυτή η εφαρμογή, παρακαλώ υποστήριξης την ανάπτυξη των εφαρμογών Fossify.</string>
+    <string name="confirm_storage_access_restricted_text">Λόγω περιορισμών του συστήματος, αυτός ο φάκελος δεν είναι διαθέσιμος.</string>
+    <string name="confirm_storage_access_restricted_text_open_system">Άνοιγμα σε εφαρμογή συστήματος</string>
+    <string name="confirm_storage_access_restricted_text_not_found">Δεν ήταν δυνατή η εύρεση εφαρμογής διαχείρισης αρχείων του συστήματος.</string>
+    <string name="exif">EXIF</string>
+    <string name="number_of_items">Αριθμός αντικειμένων</string>
+    <string name="reorder_items_by_dragging">Αναδιάταξη στοιχείων με σύρσιμο</string>
+    <string name="pin">PIN</string>
+    <string name="days_letter">%dd</string>
+    <string name="usb">USB</string>
+    <string name="rate_app_prompt">Σας αρέσει η εφαρμογή; Παρακαλούμε βαθμολογήστε την στο Google Play.</string>
+    <string name="copyright">v %1$s\nΠνευματικά δικαιώματα © Fossify %2$d</string>
+    <string name="update_thank_you">Παρακαλώ ενημερώστε το Fossify Σας ευχαριστούμε στην πιο πρόσφατη έκδοση</string>
+    <string name="label_with_badge">%1$s %2$s</string>
+    <string name="translation_arabic">Αραβικά</string>
+    <string name="translation_azerbaijani">Αζέρικα</string>
+    <string name="translation_belarusian">Λευκορωσικά</string>
+    <string name="translation_bengali">Μπενγκάλι</string>
+    <string name="translation_breton">Βρετονικά</string>
+    <string name="translation_bulgarian">Βουλγαρικά</string>
+    <string name="translation_central_kurdish">Κεντρικά Κουρδικά</string>
+    <string name="translation_catalan">Καταλανικά</string>
+    <string name="translation_chuvash">Τσουβασικά</string>
+    <string name="translation_czech">Τσέχικα</string>
+    <string name="translation_esperanto">Εσπεράντο</string>
+    <string name="translation_welsh">Ουαλικά</string>
+    <string name="translation_danish">Δανέζικα</string>
+    <string name="translation_english">Αγγλικά</string>
+    <string name="translation_german">Γερμανικά</string>
+    <string name="translation_greek">Ελληνικά</string>
+    <string name="translation_spanish">Ισπανικά</string>
+    <string name="translation_basque">Βάσκικα</string>
+    <string name="translation_persian">Περσικά</string>
+    <string name="translation_finnish">Φινλανδικά</string>
+    <string name="translation_french">Γαλλικά</string>
+    <string name="translation_galician">Γαλικιακά</string>
+    <string name="translation_gujarati">Γκουτζαράτι</string>
+    <string name="translation_hindi">Χίντι</string>
+    <string name="translation_croatian">Κροατικά</string>
+    <string name="translation_hungarian">Ουγγρικά</string>
+    <string name="translation_indonesian">Ινδονησιακά</string>
+    <string name="translation_italian">Ιταλικά</string>
+    <string name="translation_hebrew">Εβραϊκά</string>
+    <string name="translation_japanese">Ιαπωνικά</string>
+    <string name="translation_kabyle">Καβύλ</string>
+    <string name="translation_korean">Κορεάτικα</string>
+    <string name="translation_latvian">Λετονικά</string>
+    <string name="translation_lithuanian">Λιθουανικά</string>
+    <string name="translation_nepali">Νεπαλικά</string>
+    <string name="translation_norwegian">Νορβηγικά</string>
+    <string name="translation_dutch">Ολλανδικά</string>
+    <string name="translation_polish">Πολωνικά</string>
+    <string name="translation_portuguese">Πορτογαλικά</string>
+    <string name="translation_romanian">Ρουμανικά</string>
+    <string name="translation_russian">Ρωσικά</string>
+    <string name="translation_slovak">Σλοβάκικα</string>
+    <string name="translation_slovenian">Σλοβένικα</string>
+    <string name="translation_serbian">Σερβικά</string>
+    <string name="translation_swedish">Σουηδικά</string>
+    <string name="translation_tamil">Ταμίλ</string>
+    <string name="translation_turkish">Τουρκικά</string>
+    <string name="translation_ukrainian">Ουκρανικά</string>
+    <string name="translation_vietnamese">Βιετναμέζικα</string>
+    <string name="translation_chinese_hk">Κινέζικα (Χονγκ Κονγκ)</string>
+    <string name="translation_chinese_cn">Κινέζικα (Απλοποιημένα)</string>
+    <string name="translation_chinese_tw">Κινέζικα (Παραδοσιακά)</string>
+    <string name="sms_mms_title">SMS MMS (διαχείριση SMS και MMS)</string>
+    <string name="pdf_view_pager_title">PDFViewPager (Προβολή PDF)</string>
+    <string name="pdf_viewer_title">Android PdfViewer (Προβολή PDF)</string>
+    <string name="commonmark_title">CommonMark (αναλυτής Markdown)</string>
+    <string name="jsoup_title">jsoup (αναλυτής HTML)</string>
+    <string name="commons_csv_title">Apache Commons CSV (αναλυτής CSV)</string>
+    <string name="subsampling_title">Subsampling Scale Image View (προβολή εικόνας με δυνατότητα μεγέθυνσης)</string>
+    <string name="glide_title">Glide (φόρτωση και προσωρινή αποθήκευση εικόνων)</string>
+    <string name="picasso_title">Picasso (φόρτωση και προσωρινή αποθήκευση εικόνων)</string>
+    <string name="cropper_title">Android Image Cropper (περικοπή και περιστροφή εικόνας)</string>
+    <string name="rtl_viewpager_title">RtlViewPager (σύρσιμο από δεξιά προς τα αριστερά)</string>
+    <string name="joda_title">Joda-Time (αντικατάσταση ημερομηνίας Java)</string>
+    <string name="stetho_title">Stetho (αποσφαλμάτωση βάσεων δεδομένων)</string>
+    <string name="otto_title">Otto (δίαυλος συμβάντων)</string>
+    <string name="photoview_title">PhotoView (GIFs με δυνατότητα μεγέθυνσης)</string>
+    <string name="pattern_title">PatternLockView (προστασία με μοτίβο)</string>
+    <string name="reprint_title">Reprint (προστασία αποτυπώματος)</string>
+    <string name="gif_drawable_title">Gif Drawable (φόρτωση GIFs)</string>
+    <string name="autofittextview_title">AutoFitTextView (αυτόματη προσαρμογή μεγέθους κειμένου)</string>
+    <string name="robolectric_title">Robolectric (πλαίσιο ελέγχου)</string>
+    <string name="espresso_title">Espresso (βοηθητικό εργαλείο δοκιμών)</string>
+    <string name="gson_title">Gson (αναλυτής JSON)</string>
+    <string name="leak_canary_title">Leak Canary (ανιχνευτής διαρροών μνήμης)</string>
+    <string name="number_picker_title">Number Picker (προσαρμόσιμος επιλογέας αριθμών)</string>
+    <string name="exoplayer_title">ExoPlayer (αναπαραγωγέας βίντεο)</string>
+    <string name="sanselan_title">Apache Sanselan (ανάγνωση μεταδεδομένων εικόνας)</string>
+    <string name="filters_title">Android Photo Filters (φίλτρα εικόνας)</string>
+    <string name="gesture_views_title">Gesture Views (εικόνες με δυνατότητα μεγέθυνσης)</string>
+    <string name="indicator_fast_scroll_title">Indicator Fast Scroll (γράμματα στη μπάρα κύλισης)</string>
+    <string name="event_bus_title">Event Bus (επικοινωνία εντός της εφαρμογής)</string>
+    <string name="audio_record_view_title">Audio Record View (οπτικοποίηση ήχου)</string>
+    <string name="apng_title">APNG Android (υποστήριξη για κινούμενα WebP)</string>
+    <string name="m3u_parser_title">M3U Parser (διαχείριση αρχείων λίστας αναπαραγωγής m3u)</string>
+    <string name="android_lame_title">AndroidLame (κωδικοποιητής mp3)</string>
+    <string name="zip4j_title">Zip4j (συμπίεση και αποσυμπίεση ZIP)</string>
+    <string name="evalex_title">EvalEx (αξιολόγηση μαθηματικών εκφράσεων)</string>
+    <string name="mammoth_title">Mammoth (μετατροπέας DOCX)</string>
+    <string name="root">Root</string>
+    <string name="solarized">Solarized</string>
 </resources>
