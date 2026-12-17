@@ -971,7 +971,7 @@
     <string name="november_short">Nov</string>
     <string name="december_short">Dec</string>
     <string name="saturday_letter">S</string>
-    <string name="donate_short">Apóianos mercando &lt;a href=https://play.google.com/store/apps/details?id=org.fossify.thankyou&gt;Grazas Fossify&lt;/a&gt;, desbloquearás todas as características da app incluíndo a personalización da cor.</string>
+    <string name="donate_short">Gústache Fossify? Apoia o desenvolvemento das nosas aplicacións sen anuncios mercando &lt;a href=\"https://play.google.com/store/apps/details?id=org.fossify.thankyou\"&gt;Fossify Thank You&lt;/a&gt;. Tamén habilitará tipos de letra personalizados e axustes compartidos de personalización entre aplicacións Fossify . Grazas polo teu apoio!</string>
     <string name="update_thank_you">Por favor actualiza Grazas Fossify á última vesión</string>
     <string name="badge_deprecated">(retirada)</string>
     <string name="label_with_badge">%1$s %2$s</string>
@@ -986,4 +986,10 @@
     <string name="font_monospace">Monoespazada</string>
     <string name="select_font_file">Escolmar arquivo de fonte…</string>
     <string name="invalid_font_file">Arquivo de fonte non válido</string>
+    <string name="mammoth_title">Mammoth (convertedor DOCX)</string>
+    <string name="commonmark_title">CommonMark (analizador Markdown)</string>
+    <string name="jsoup_title">jsoup (analizador HTML)</string>
+    <string name="commons_csv_title">Apache Commons CSV (analizador CSV)</string>
+    <string name="rate_app_prompt">Gústache á aplicación? Puntúaa en Google Play.</string>
+    <string name="donation_prompt">Se gostas de usar esta aplicación, valora apoiar o desenvolvemento de Fossify.</string>
 </resources>
