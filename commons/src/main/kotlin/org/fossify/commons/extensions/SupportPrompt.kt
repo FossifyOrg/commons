@@ -10,12 +10,8 @@ private const val RATING_DELAY_MILLIS = 5L * DAY_MILLIS
 private const val DONATION_DELAY_MILLIS = 10L * DAY_MILLIS
 
 internal fun Activity.showAutomaticSupportPromptIfEligible() {
-    if (resources.getBoolean(R.bool.is_paid_app)) {
-        return
-    }
-
     val config = baseConfig
-    val isSupporter = hasThankYouUnlock()
+    val canAskForDonation = !resources.getBoolean(R.bool.is_paid_app) && !hasThankYouUnlock()
     val now = System.currentTimeMillis()
     if (config.supportPromptFirstLaunchTimestamp == 0L) {
         config.supportPromptFirstLaunchTimestamp = now
@@ -30,7 +26,7 @@ internal fun Activity.showAutomaticSupportPromptIfEligible() {
         RateAppDialog(this, onRate = { launchAppRatingPage() }) {
             config.wasRatePromptShown = true
         }
-    } else if (!config.wasDonationPromptShown && elapsed >= DONATION_DELAY_MILLIS && !isSupporter) {
+    } else if (canAskForDonation && !config.wasDonationPromptShown && elapsed >= DONATION_DELAY_MILLIS) {
         DonateDialog(this) {
             config.wasDonationPromptShown = true
         }
