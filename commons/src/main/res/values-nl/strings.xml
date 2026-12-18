@@ -590,7 +590,7 @@
     <string name="password_protect_file_deletion">Bestandsbewerkingen Verwijderen en Verplaatsen met wachtwoord beveiligen</string>
     <string name="keep_last_modified">Datum laatst gewijzigd na bestandsbewerkingen behouden</string>
     <string name="show_info_bubble">Bij slepen van schuifbalk extra informatie tonen</string>
-    <string name="prevent_phone_from_sleeping">Slaapstand voorkomen wanneer de app actief is</string>
+    <string name="prevent_phone_from_sleeping">Scherm ingeschakeld houden</string>
     <string name="skip_delete_confirmation">Niet om bevestiging vragen bij verwijderen</string>
     <string name="enable_pull_to_refresh">Verversen door vegen vanaf de bovenkant inschakelen</string>
     <string name="use_24_hour_time_format">24-uurs tijdnotatie gebruiken</string>
