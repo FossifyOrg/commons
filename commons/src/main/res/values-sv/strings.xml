@@ -610,7 +610,7 @@
     <string name="password_protect_file_deletion">Lösenordsskydda borttagning och flytt av filer</string>
     <string name="keep_last_modified">Behåll senast ändrad-tider vid filåtgärder</string>
     <string name="show_info_bubble">Visa en informationsbubbla när jag rullar genom objekt genom att dra rullningslisten</string>
-    <string name="prevent_phone_from_sleeping">Hindra aktivering av viloläge när appen körs i förgrunden</string>
+    <string name="prevent_phone_from_sleeping">Håll skärmen på</string>
     <string name="skip_delete_confirmation">Hoppa alltid över dialogrutan för bekräftelse av borttagning</string>
     <string name="enable_pull_to_refresh">Aktivera uppdatering vid svepning från överkant</string>
     <string name="use_24_hour_time_format">Använd 24-timmarsformat</string>
