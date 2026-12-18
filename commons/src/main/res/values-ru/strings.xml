@@ -686,7 +686,7 @@
     <string name="password_protect_file_deletion">Защита паролем удаления и перемещения файлов</string>
     <string name="keep_last_modified">Не обновлять время последнего изменения при файловых операциях</string>
     <string name="show_info_bubble">Показывать информационное окно при прокрутке элементов перетаскиванием полосы прокрутки</string>
-    <string name="prevent_phone_from_sleeping">Запретить спящий режим, пока приложение находится на переднем плане</string>
+    <string name="prevent_phone_from_sleeping">Не отключать экран</string>
     <string name="skip_delete_confirmation">Пропускать диалог подтверждения удаления</string>
     <string name="enable_pull_to_refresh">Использовать жест \"потянуть для обновления\" в верхней части экрана</string>
     <string name="use_24_hour_time_format">24-часовой формат времени</string>
