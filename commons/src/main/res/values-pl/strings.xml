@@ -683,7 +683,7 @@
     <string name="password_protect_file_deletion">Chroń hasłem usuwanie i przenoszenie elementów</string>
     <string name="keep_last_modified">Utrzymuj starą datę modyfikacji po operacjach na plikach</string>
     <string name="show_info_bubble">Pokazuj dodatkowe informacje o elementach przy przeciąganiu paska przewijania</string>
-    <string name="prevent_phone_from_sleeping">Zapobiegaj przechodzeniu urządzenia w tryb uśpienia, gdy aplikacja jest aktywna</string>
+    <string name="prevent_phone_from_sleeping">Pozostawiaj ekran włączony</string>
     <string name="skip_delete_confirmation">Nie pokazuj okna potwierdzenia usunięcia elementów</string>
     <string name="enable_pull_to_refresh">Włącz gest pociągnięcia ekranu od góry w celu odświeżenia widoku</string>
     <string name="use_24_hour_time_format">Używaj 24-godzinnego formatu czasu</string>
