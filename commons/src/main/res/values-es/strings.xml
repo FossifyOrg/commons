@@ -640,7 +640,7 @@
     <string name="password_protect_file_deletion">Proteger con contraseña eliminar y mover archivos</string>
     <string name="keep_last_modified">Mantener el último valor modificado por última vez en las operaciones de archivo</string>
     <string name="show_info_bubble">Mostrar una burbuja de información al desplazar elementos arrastrando la barra de desplazamiento</string>
-    <string name="prevent_phone_from_sleeping">No dejar dormir el teléfono con la aplicación en primer plano</string>
+    <string name="prevent_phone_from_sleeping">Mantener la pantalla encendida</string>
     <string name="skip_delete_confirmation">Omitir siempre el diálogo de confirmación de eliminación</string>
     <string name="enable_pull_to_refresh">Habilitar tirar desde la parte superior para refrescar</string>
     <string name="use_24_hour_time_format">Usar el formato 24 horas</string>
