@@ -612,7 +612,7 @@
     <string name="password_protect_file_deletion">Mit Passwort vor Löschen und Verschieben schützen</string>
     <string name="keep_last_modified">Altes Änderungsdatum bei Dateioperationen beibehalten</string>
     <string name="show_info_bubble">Beim Scrollen mit dem Scrollbalken Infofenster anzeigen</string>
-    <string name="prevent_phone_from_sleeping">Verhindern, dass das Gerät in den Ruhemodus wechselt, solange die App im Vordergrund läuft</string>
+    <string name="prevent_phone_from_sleeping">Bildschirm eingeschaltet lassen</string>
     <string name="skip_delete_confirmation">Beim Löschen keinen Bestätigungsdialog anzeigen</string>
     <string name="enable_pull_to_refresh">„Auffrischen“ durch Ziehen von der oberen Kante aktivieren</string>
     <string name="use_24_hour_time_format">24-Stunden-Zählung verwenden</string>
