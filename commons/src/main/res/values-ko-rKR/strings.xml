@@ -380,7 +380,7 @@
     <string name="password_protect_file_deletion">파일 삭제와 이동에 암호설정</string>
     <string name="keep_last_modified">파일 작업 시 오래된 마지막 변경 값을 유지</string>
     <string name="show_info_bubble">스크롤바 드래그 시 툴팁 활성화</string>
-    <string name="prevent_phone_from_sleeping">앱 실행중 화면 자동 꺼짐 방지</string>
+    <string name="prevent_phone_from_sleeping">화면 꺼짐 방지</string>
     <string name="skip_delete_confirmation">삭제 확인창 비활성화</string>
     <string name="enable_pull_to_refresh">아래로 스와이프하여 새로고침하기</string>
     <string name="use_24_hour_time_format">24시간 표시 사용</string>
@@ -509,7 +509,7 @@
             감사합니다
         ]]></string>
     <string name="sideloaded_app"><![CDATA[
-            앱 버전이 손상된 것 같습니다. <a href="%s">여기</a>에서 정식 버전을 다운로드하세요.
+            앱 버전이 손상된 것 같습니다. <a href="%s">여기</a>에서 원본 버전을 다운로드하세요</a>.
         ]]></string>
     <string name="frequently_asked_questions">자주 묻는 질문</string>
     <string name="faq_1_title_commons">위젯 목록에 이 앱이 표시되지 않으면 어떻게 해야 하나요?</string>
