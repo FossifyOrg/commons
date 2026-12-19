@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="ok">Одобри</string>
-    <string name="cancel">Поништи</string>
+    <string name="ok">ОК</string>
+    <string name="cancel">Одустани</string>
     <string name="back">Назад</string>
     <string name="nothing">Ништа</string>
     <string name="later">Касније</string>
@@ -17,8 +17,8 @@
     <string name="no_browser_found">Није пронађен ниједан претраживач</string>
     <string name="no_email_client_found">Није пронађен ниједан клијент е-поште</string>
     <string name="set_as">Подеси као</string>
-    <string name="copy_to_clipboard">Копирај у међуспремник</string>
-    <string name="copy_number_to_clipboard">Копирајте број у међуспремник</string>
+    <string name="copy_to_clipboard">Копирај у клипборд</string>
+    <string name="copy_number_to_clipboard">Копирај број у клипборд</string>
     <string name="value_copied_to_clipboard">Вредност копирана у клипборд</string>
     <string name="value_copied_to_clipboard_show">Вредност копирана у клипборд:\n%s</string>
     <string name="dial_number">Позовите број</string>
@@ -38,13 +38,13 @@
     <string name="email">Е-пошта</string>
     <string name="previous">Претходна</string>
     <string name="playpause">Пусти / Пауза</string>
-    <string name="next">Следећи</string>
+    <string name="next">Следећа</string>
     <string name="no_contacts_found">Није пронађен ниједан контакт</string>
-    <string name="request_the_required_permissions">Затражите потребне дозволе</string>
+    <string name="request_the_required_permissions">Тражи потребне дозволе</string>
     <string name="no_access_to_contacts">Апликација није могла да приступи вашим контактима</string>
     <string name="no_phone_call_permission">Апликација нема дозволу за иницирање телефонских позива, одобрите је у подешавањима уређаја</string>
     <string name="insert_text_here">Уметните текст овде</string>
-    <string name="call_person">Позив %s</string>
+    <string name="call_person">Позови %s</string>
     <string name="zero">Нула</string>
     <string name="one">Једно</string>
     <string name="two">Два</string>
@@ -61,12 +61,12 @@
     <string name="add_to_existing_contact">Додајте постојећем контакту</string>
     <string name="app_corrupt">Апликација је оштећена</string>
     <string name="disclaimer">Одрицање од одговорности</string>
-    <string name="take_photo">Фотографисати</string>
+    <string name="take_photo">Фотографиши</string>
     <string name="choose_photo">Изаберите фотографију</string>
     <string name="choose_video">Изаберите видео</string>
     <string name="choose_contact">Изаберите контакт</string>
     <string name="choose_file">Одаберите датотеку</string>
-    <string name="record_audio">Снимити звук</string>
+    <string name="record_audio">Сними звук</string>
     <string name="record_video">Видео запис</string>
     <string name="updating">Ажурирање…</string>
     <string name="phone_storage">Меморија телефона</string>
@@ -74,12 +74,12 @@
     <string name="birthday">Рођендан</string>
     <string name="anniversary">Годишњица</string>
     <string name="home">Кућа</string>
-    <string name="work">Рад</string>
+    <string name="work">Посао</string>
     <string name="mobile">Мобилни</string>
     <string name="main_number">Главни</string>
-    <string name="work_fax">Радни факс</string>
+    <string name="work_fax">Пословни факс</string>
     <string name="home_fax">Кућни факс</string>
-    <string name="pager">Позивник</string>
+    <string name="pager">Пејџер</string>
     <string name="no_phone_number_found">Број телефона није пронађен</string>
     <string name="change_view_type">Промени тип прегледа</string>
     <string name="grid">Мрежа</string>
@@ -104,27 +104,27 @@
     </plurals>
     <string name="manage_blocked_numbers">Управљајте блокираним бројевима</string>
     <string name="not_blocking_anyone">Не блокирате никога.</string>
-    <string name="add_a_blocked_number">Додајте блокирани број</string>
-    <string name="block_number">Број блока</string>
-    <string name="block_numbers">Блокирајте бројеве</string>
+    <string name="add_a_blocked_number">Додај блокирани број</string>
+    <string name="block_number">Блокирај број</string>
+    <string name="block_numbers">Блокирај бројеве</string>
     <string name="blocked_numbers">Блокирани бројеви</string>
     <string name="export_blocked_numbers">Извезите блокиране бројеве</string>
     <string name="import_blocked_numbers">Увезите блокиране бројеве</string>
     <string name="must_make_default_dialer">Морате да подесите ову апликацију као подразумевану апликацију за бирање бројева да бисте користили блокиране бројеве.</string>
     <string name="block_confirmation">Да ли сте сигурни да желите да блокирате \"%s\"?</string>
-    <string name="block_unknown_calls">Блокирајте позиве из несачуваних контаката</string>
-    <string name="block_hidden_calls">Блокирај позиве са скривених бројева</string>
-    <string name="block_unknown_messages">Блокирајте поруке од несачуваних контаката</string>
-    <string name="block_hidden_messages">Блокирај поруке са скривених бројева</string>
+    <string name="block_unknown_calls">Блокирање позива из несачуваних контаката</string>
+    <string name="block_hidden_calls">Блокирање позива са скривених бројева</string>
+    <string name="block_unknown_messages">Блокирање порука од несачуваних контаката</string>
+    <string name="block_hidden_messages">Блокирање порука са скривених бројева</string>
     <string name="add_blocked_number_helper_text">Унесите број или образац (нпр. *12345*, +1*8888) да бисте блокирали све позиве и поруке са бројева који одговарају шаблону.</string>
-    <string name="must_make_default_caller_id_app">Не могу блокирати непознате бројеве без дозволе ИД позиваоца.</string>
+    <string name="must_make_default_caller_id_app">Није могуће блокирати непознате бројеве без дозволе ИД позиваоца.</string>
     <string name="block_contact_success">Контакт је блокиран</string>
     <string name="favorites">Омиљено</string>
     <string name="add_favorites">Додај омиљене</string>
     <string name="add_to_favorites">Додај у омиљене</string>
     <string name="remove_from_favorites">Уклони из омиљених</string>
     <string name="search">Претрага</string>
-    <string name="type_2_characters">Укуцај најмање 2 карактера да стартујеш претрагу.</string>
+    <string name="type_2_characters">Укуцај најмање 2 карактера да започнеш претрагу.</string>
     <string name="filter">Филтер</string>
     <string name="no_items_found">Нема резултата.</string>
     <string name="change_filter">Промени филтер</string>
@@ -142,20 +142,20 @@
     <string name="rename_folder_root">Није могуће преименовати почетну фасциклу складишта</string>
     <string name="rename_folder_ok">Фасцикла је успешно преименована</string>
     <string name="renaming_folder">Мења се име фасцикле</string>
-    <string name="filename_cannot_be_empty">Име датотеке не може бити празно</string>
-    <string name="filename_invalid_characters">Име датотеке садржи недозвољене карактере</string>
-    <string name="filename_invalid_characters_placeholder">Име датотеке \'%s\' садржи недозвољене карактере</string>
-    <string name="extension_cannot_be_empty">Тип датотеке не може бити празан</string>
-    <string name="source_file_doesnt_exist">Изворни код датотеке %s не постоји</string>
-    <string name="prepend_filenames">Додај текст пре имена датотека</string>
-    <string name="append_filenames">Додај текст након имена датотека</string>
+    <string name="filename_cannot_be_empty">Назив фајла не може бити празно</string>
+    <string name="filename_invalid_characters">Назив фајла садржи недозвољене карактере</string>
+    <string name="filename_invalid_characters_placeholder">Назив фајла \'%s\' садржи недозвољене карактере</string>
+    <string name="extension_cannot_be_empty">Тип фајла не може бити празан</string>
+    <string name="source_file_doesnt_exist">Изворни код фајла %s не постоји</string>
+    <string name="prepend_filenames">Додај текст пре имена фајла</string>
+    <string name="append_filenames">Додај текст након имена фајла</string>
     <string name="simple_renaming">Једноставно преименовање</string>
     <string name="pattern_renaming">Шаблон</string>
     <string name="string_to_add">Текст за додавање</string>
     <string name="rename_date_time_pattern">%Y - година \n%M - месец \n%D - дан \n%h - сат \n%m - минут \n%s - секунда \n%i - број се повећава са 1</string>
-    <string name="filename_without_txt">Име датотеке (без .ткт)</string>
-    <string name="filename_without_json">Име датотеке (без .јсон)</string>
-    <string name="filename_without_zip">Име датотеке (без .зип-а)</string>
+    <string name="filename_without_txt">Назив фајла (без .txt)</string>
+    <string name="filename_without_json">Назив фајла (без .json)</string>
+    <string name="filename_without_zip">Назив фајла (без .zip)</string>
     <string name="cannot_hide_files">Почевши од Андроида 11 више не можете сакрити датотеке и фасцикле</string>
     <string name="copy">Копирај</string>
     <string name="move">Премести</string>
@@ -167,7 +167,7 @@
     <string name="select_destination">Изабери одредиште</string>
     <string name="click_select_destination">Кликни да изабереш одредиште</string>
     <string name="invalid_destination">Не могу да пишем у изабрано одредиште</string>
-    <string name="please_select_destination">Изабери одредиште</string>
+    <string name="please_select_destination">Изаберите одредиште</string>
     <string name="source_and_destination_same">Извор и одредиште не могу бити исти</string>
     <string name="copy_failed">Не могу да копирам датотеке</string>
     <string name="copying">Копирам…</string>
@@ -184,7 +184,7 @@
     <string name="could_not_create_folder">Не могу да направим фасциклу %s</string>
     <string name="could_not_create_file">Не могу да направим датотеку %s</string>
     <string name="no_new_items">Нису пронађене нове ставке</string>
-    <string name="no_space">Одредиште нема довољно слободног простора. \nПотребан %1$s, доступан %2$s</string>
+    <string name="no_space">Одредиште нема довољно слободног простора.\nПотребан %1$s, доступан %2$s</string>
     <string name="system_service_disabled">Системска услуга за избор датотека и фасцикли је недоступна</string>
     <string name="create_new">Направи ново</string>
     <string name="folder">Фасцикла</string>
@@ -242,7 +242,7 @@
     </plurals>
     <string name="select_storage">Изабери складиште</string>
     <string name="storage">Складиште</string>
-    <string name="internal">Унутрашња</string>
+    <string name="internal">Интерно</string>
     <string name="sd_card">СД картица</string>
     <string name="root">Почетно</string>
     <string name="wrong_root_selected">Изабрана је погрешна фасцикла, молим вас изаберите почетну фасциклу на СД картици</string>
@@ -253,7 +253,7 @@
     <string name="path">Стаѕа</string>
     <string name="items_selected">Ставки селектовано</string>
     <string name="direct_children_count">Број директних потомака</string>
-    <string name="files_count">Укупан број датотека</string>
+    <string name="files_count">Укупан број фајлова</string>
     <string name="resolution">Резолуција</string>
     <string name="duration">Дужина</string>
     <string name="artist">Уметник</string>
@@ -289,7 +289,9 @@
     <string name="cannot_be_undone">Ова радња се не може опозвати.</string>
     <string name="save_before_closing">Имате несачуване измене. Сачувај пре изласка?</string>
     <string name="global_theme_success">Боје су ажуриране успешно. Нова тема под именом \'Shared\' је додата, молимо вас да је користите за ажурирање свих боја у будућности.</string>
-    <string name="purchase_thank_you"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Молимо вас купите <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> да бисте откључали ову функцију и подржали наш развој. Хвала вам!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="purchase_thank_you"><![CDATA[
+            Молимо вас купите <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> да бисте откључали ову функцију и подржали наш развој. Хвала вам!
+        ]]></string>
     <string name="light_theme">Светла</string>
     <string name="dark_theme">Тамна</string>
     <string name="auto_light_dark_theme">Ауто светло / тамно</string>
@@ -338,7 +340,7 @@
     <string name="date_created">Датум креирања</string>
     <string name="date_taken">Датум настанка</string>
     <string name="title">Наслов</string>
-    <string name="filename">Име фајла</string>
+    <string name="filename">Назив фајла</string>
     <string name="extension">Тип фајла</string>
     <string name="random">Насумично</string>
     <string name="sort_randomly">Сортирај насумично</string>
@@ -413,57 +415,57 @@
     <plurals name="minutes">
         <item quantity="one">%d минут</item>
         <item quantity="few">%d минутa</item>
-        <item quantity="other">%d минутe</item>
+        <item quantity="other">%d минута</item>
     </plurals>
     <plurals name="hours">
         <item quantity="one">%d сат</item>
-        <item quantity="few">%d сати</item>
+        <item quantity="few">%d сата</item>
         <item quantity="other">%d сати</item>
     </plurals>
     <plurals name="days">
         <item quantity="one">%d дан</item>
         <item quantity="few">%d данa</item>
-        <item quantity="other">%d дани</item>
+        <item quantity="other">%d дана</item>
     </plurals>
     <plurals name="weeks">
         <item quantity="one">%d недеља</item>
-        <item quantity="few">%d недеља</item>
-        <item quantity="other">%d недељe</item>
+        <item quantity="few">%d недеље</item>
+        <item quantity="other">%d недеља</item>
     </plurals>
     <plurals name="months">
         <item quantity="one">%d месец</item>
-        <item quantity="few">%d месеци</item>
+        <item quantity="few">%d месеца</item>
         <item quantity="other">%d месеци</item>
     </plurals>
     <plurals name="years">
         <item quantity="one">%d година</item>
-        <item quantity="few">%d година</item>
-        <item quantity="other">%d годинe</item>
+        <item quantity="few">%d године</item>
+        <item quantity="other">%d година</item>
     </plurals>
     <plurals name="in_seconds">
-        <item quantity="one">%d секунда</item>
-        <item quantity="few">%d секунди</item>
-        <item quantity="other">%d секундe</item>
+        <item quantity="one">%d секунд</item>
+        <item quantity="few">%d секунде</item>
+        <item quantity="other">%d секунди</item>
     </plurals>
     <plurals name="in_minutes">
         <item quantity="one">%d минут</item>
-        <item quantity="few">%d минути</item>
-        <item quantity="other">%d минутe</item>
+        <item quantity="few">%d минута</item>
+        <item quantity="other">%d минута</item>
     </plurals>
     <plurals name="in_hours">
         <item quantity="one">%d сат</item>
-        <item quantity="few">%d сати</item>
+        <item quantity="few">%d сата</item>
         <item quantity="other">%d сати</item>
     </plurals>
     <plurals name="in_days">
         <item quantity="one">%d дан</item>
         <item quantity="few">%d данa</item>
-        <item quantity="other">%d дани</item>
+        <item quantity="other">%d дана</item>
     </plurals>
     <plurals name="in_weeks">
-        <item quantity="one">%d недеља</item>
+        <item quantity="one">%d недељу</item>
         <item quantity="few">%d недеља</item>
-        <item quantity="other">%d недељe</item>
+        <item quantity="other">%d недеља</item>
     </plurals>
     <plurals name="in_months">
         <item quantity="one">%d месец</item>
@@ -471,9 +473,9 @@
         <item quantity="other">%d месеци</item>
     </plurals>
     <plurals name="in_years">
-        <item quantity="one">%d година</item>
+        <item quantity="one">%d годину</item>
         <item quantity="few">%d година</item>
-        <item quantity="other">%d годинe</item>
+        <item quantity="other">%d година</item>
     </plurals>
     <plurals name="seconds_before">
         <item quantity="one">%d секунд пре тога</item>
@@ -547,13 +549,13 @@
     </plurals>
     <string name="alarm_goes_off_in">Преостало време до активације аларма:\n%s</string>
     <string name="reminder_triggers_in">Преостало време до активације подсетника:\n%s</string>
-    <string name="time_remaining">Преостало време: \n%s</string>
+    <string name="time_remaining">Преостало време:\n%s</string>
     <string name="alarm_warning">Проверите да ли аларм ради како треба пре него што кренете да се ослањате на њега. Дешава се да не ради како треба због ограничења у систему која се односе на уштеду батерије.</string>
     <string name="reminder_warning">Уверите се да подсетник ради како треба пре него што кренете да се ослањате на њега. Дешава се да не ради како треба због ограничења у систему која се односе на уштеду батерије.</string>
     <string name="notifications_disabled">Обавештења ове апликације су онемогућена. У подешавањима уређаја их можете укључити.</string>
     <string name="alarm">Аларм</string>
-    <string name="snooze">Успавај</string>
-    <string name="dismiss">Вољно</string>
+    <string name="snooze">Одложи</string>
+    <string name="dismiss">Искључи</string>
     <string name="no_reminder">Без подсетника</string>
     <string name="at_start">Приликом старта</string>
     <string name="system_sounds">Системски звукови</string>
@@ -609,7 +611,7 @@
     <string name="saving_label">Чување</string>
     <string name="startup">Стартовање</string>
     <string name="text">Текст</string>
-    <string name="migrating">Селидба</string>
+    <string name="migrating">Пребацивање података</string>
     <string name="quality">Квалитет</string>
     <string name="main_screen">Главни екран</string>
     <string name="thumbnails">Сличице</string>
@@ -625,7 +627,7 @@
     <string name="manage_shown_tabs">Управљајте приказаним картицама</string>
     <string name="default_tab_to_open">Таб за отварање при покретању апликације</string>
     <string name="favorites_tab">Фаворити</string>
-    <string name="call_history_tab">Позив историја</string>
+    <string name="call_history_tab">Историја позива</string>
     <string name="groups_tab">Групе</string>
     <string name="last_used_tab">Последњи коришћени</string>
     <string name="restore_this_file">Поврати овај фајл</string>
@@ -635,7 +637,7 @@
     <string name="files_restored_successfully">Фајлови су повраћени успешно</string>
     <string name="empty_recycle_bin_confirmation">Да ли сте сигурни да желите да испразните канту за отпатке? Датотеке ће бити трајно обрисане.</string>
     <string name="recycle_bin_empty">Канта за отпатке је празна</string>
-    <string name="moving_recycle_bin_items_disabled">Премештање ставки из канте за отпатке је онемогућено, употребите повраћај датотека</string>
+    <string name="moving_recycle_bin_items_disabled">Премештање ставки из канте за отпатке је онемогућено, употребите повраћај датотека.</string>
     <string name="show_the_recycle_bin">Прикажи канту за отпатке</string>
     <string name="hide_the_recycle_bin">Сакриј канту за отпатке</string>
     <plurals name="moving_items_into_bin">
@@ -682,13 +684,13 @@
     <string name="in_october">у октобру</string>
     <string name="in_november">у новембру</string>
     <string name="in_december">у децембру</string>
-    <string name="monday">Понедељак</string>
-    <string name="tuesday">Уторак</string>
-    <string name="wednesday">Среда</string>
-    <string name="thursday">Четвртак</string>
-    <string name="friday">Петак</string>
-    <string name="saturday">Субота</string>
-    <string name="sunday">Недеља</string>
+    <string name="monday">понедељак</string>
+    <string name="tuesday">уторак</string>
+    <string name="wednesday">среда</string>
+    <string name="thursday">четвртак</string>
+    <string name="friday">петак</string>
+    <string name="saturday">субота</string>
+    <string name="sunday">недеља</string>
     <string name="monday_letter">П</string>
     <string name="tuesday_letter">У</string>
     <string name="wednesday_letter">С</string>
@@ -696,19 +698,19 @@
     <string name="friday_letter">П</string>
     <string name="saturday_letter">С</string>
     <string name="sunday_letter">Н</string>
-    <string name="monday_short">Пон</string>
-    <string name="tuesday_short">Уто</string>
-    <string name="wednesday_short">Сре</string>
-    <string name="thursday_short">Чет</string>
-    <string name="friday_short">Пет</string>
-    <string name="saturday_short">Суб</string>
-    <string name="sunday_short">Нед</string>
+    <string name="monday_short">пон</string>
+    <string name="tuesday_short">уто</string>
+    <string name="wednesday_short">сре</string>
+    <string name="thursday_short">чет</string>
+    <string name="friday_short">пет</string>
+    <string name="saturday_short">суб</string>
+    <string name="sunday_short">нед</string>
     <string name="it_is_free">Бесплатна је до: %s. Ако је преузмете до тада, моћи ћете да је користите бесплатно заувек.</string>
     <string name="more_info">Више информација</string>
     <string name="upgrade">Унапређивање</string>
     <string name="upgrade_calendar">Морате да преселите локално складиштене догађаје ручно преко извожења у .ics датотеку, а затим да увезете. Можете наћи дугмад за увоз и извоз у главном екрану.</string>
     <string name="about">О апликацији</string>
-    <string name="website_label">За изворни код посаетите</string>
+    <string name="website_label">За изворни код посетите</string>
     <string name="email_label">Пошаљите ваше повратне информације или сугестије на</string>
     <string name="invite_friends">Позовите пријатеље</string>
     <string name="share_text">Посетите %1$s на %2$s</string>
@@ -725,10 +727,10 @@
     <string name="before_asking_question_read_faq">Пре постављања питања проверите подешавања апликације и прочитајте најчешће постављана питања. Можда су решења већ ту.</string>
     <string name="make_sure_latest">Такође се уверите да користите најновију верзију апликације.</string>
     <string name="read_it">Прочитајте</string>
-    <string name="read_faq">Прочитајте ФАК</string>
+    <string name="read_faq">Прочитајте НПП</string>
     <string name="thank_you">Хвала вам</string>
     <string name="new_app"><![CDATA[
-            Поздрав,<br><br>
+Поздрав,<br><br>
             само вас обавештавамо да је нова апликација објављена:<br><br>
             <a href="%1$s">%2$s</a><br><br>
             <a href="%3$s">%4$s</a><br><br>
@@ -743,14 +745,14 @@
     <string name="clock_short">Сат</string>
     <string name="contacts_short">Контакти</string>
     <string name="dialer_short">Диалер</string>
-    <string name="draw_short">Диалер</string>
-    <string name="file_manager_short">Филе Манагер</string>
+    <string name="draw_short">Цртање</string>
+    <string name="file_manager_short">Менаџер фајлова</string>
     <string name="flashlight_short">Батеријска лампа</string>
     <string name="gallery_short">Галерија</string>
     <string name="keyboard_short">Тастатура</string>
     <string name="launcher_short">Иницијатор</string>
     <string name="music_player_short">Музички плејер</string>
-    <string name="sms_messenger_short">СМС Мессенгер</string>
+    <string name="sms_messenger_short">СМС поруке</string>
     <string name="thank_you_short">Хвала вам</string>
     <string name="voice_recorder_short">Диктафон</string>
     <string name="sideloaded_app"><![CDATA[
@@ -820,5 +822,23 @@
     <string name="edit_contact">Уредите контакт</string>
     <string name="on_contact_click">Кликните на контакт</string>
     <string name="call_contact">Позовите контакт</string>
-    <string name="view_contact">Погледајте детаље о контакту</string>
+    <string name="view_contact">Прикажи детаље о контакту</string>
+    <string name="internal_storage">Интерна меморија</string>
+    <string name="view_contact_details">Прикажи детаље о контакту</string>
+    <string name="send_sms">Пошаљи СМС</string>
+    <string name="middle_name">Средње име</string>
+    <string name="purchase_simple_thank_you">Купите Fossify Thank You</string>
+    <string name="enables_more_customization">Омогућава додатна подешавања</string>
+    <string name="general_settings">Опште</string>
+    <string name="start_week_on">Први дан у недељи</string>
+    <string name="format_phone_numbers">Форматирај бројеве телефона</string>
+    <string name="contacts_tab">Контакти</string>
+    <string name="files_tab">Фајлови</string>
+    <string name="january_short">Јан</string>
+    <string name="february_short">Феб</string>
+    <string name="june_short">Јун</string>
+    <string name="july_short">Јул</string>
+    <string name="known_issues">Познати проблеми</string>
+    <string name="more_fossify_apps">Још Фосифај апликација</string>
+    <string name="help_us">Помозите</string>
 </resources>

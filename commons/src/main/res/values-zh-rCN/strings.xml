@@ -580,7 +580,7 @@
     <string name="password_protect_file_deletion">用密码保护文件的删除和移动</string>
     <string name="keep_last_modified">文件操作后保留原有修改日期</string>
     <string name="show_info_bubble">滚动条拖动时在正在滚动的项目旁显示信息气泡</string>
-    <string name="prevent_phone_from_sleeping">应用在前台运行时，阻止设备自动休眠</string>
+    <string name="prevent_phone_from_sleeping">保持屏幕开启</string>
     <string name="skip_delete_confirmation">不再显示删除确认对话框</string>
     <string name="enable_pull_to_refresh">应用顶部下拉刷新</string>
     <string name="use_24_hour_time_format">使用 24 小时制</string>

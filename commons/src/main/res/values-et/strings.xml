@@ -602,7 +602,7 @@
     <string name="password_protect_file_deletion">Kaitse salasõnaga failide kustutamist ja teisaldamist</string>
     <string name="keep_last_modified">Failide haldamisel jäta alles ka vanatüübiline „viimati muudatud“ ajatempel</string>
     <string name="show_info_bubble">Kerimisriba sikutamisel näita kirjetekohast infomulli</string>
-    <string name="prevent_phone_from_sleeping">Kui rakendus on avatud ja kasutusel, siis takista telefoni uinumist</string>
+    <string name="prevent_phone_from_sleeping">Jäta ekraan sisselülitatuks</string>
     <string name="skip_delete_confirmation">Kustutamisel ära mitte kunagi küsi topeltkinnitust</string>
     <string name="enable_pull_to_refresh">Ülalt alla sikutamisel värskenda andmeid</string>
     <string name="use_24_hour_time_format">Kasuta 24-tunni ajavormingut</string>
