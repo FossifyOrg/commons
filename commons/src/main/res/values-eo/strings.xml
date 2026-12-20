@@ -766,7 +766,7 @@
     <string name="recycle_bin">Rubujo</string>
     <string name="list_view">Lista vido</string>
     <string name="password_protect_whole_app">Protekti la tutan aplikaĵon per pasvorto</string>
-    <string name="prevent_phone_from_sleeping">Ne permesi al la aparato dormi dum la aplikaĵo estas en la malfono</string>
+    <string name="prevent_phone_from_sleeping">Malebligi malŝalton de la ekrano</string>
     <string name="scrolling">Rulumado</string>
     <plurals name="moving_items_into_bin">
         <item quantity="one">Movado de %d elemento al la rubujo</item>
@@ -862,15 +862,7 @@
     <string name="known_issues">Konataj problemoj</string>
     <string name="keyboard_short">Klavaro</string>
     <string name="thank_you">Dankon</string>
-    <string name="new_app"><![CDATA[
-            He,<br><br>
-            Ni nur sciigas vin, ke ni lastatempe eldonis kelkajn novajn aplikaĵojn:<br><br>
-            <a href="%1$s">%2$s</a><br><br>
-            <a href="%3$s">%4$s</a><br><br>
-            <a href="%5$s">%6$s</a><br><br>
-            Vi povas elŝuti ilin per frapeti iliajn titolojn aŭ bildsimbolojn.<br><br>
-            Dankon
-        ]]></string>
+    <string name="new_app"><![CDATA["<![CDATA\n            He,<br><br>\n            Ni nur sciigas vin, ke ni lastatempe eldonis kelkajn novajn aplikaĵojn:<br><br>\n            <a href=\"%1$s\">%2$s</a><br><br>\n            <a href=\"%3$s\">%4$s</a><br><br>\n            <a href=\"%5$s\">%6$s</a><br><br>\n            Vi povas elŝuti ilin per frapeti iliajn titolojn aŭ bildsimbolojn.<br><br>\n            Dankon\n        ]]]]><![CDATA[>"]]></string>
     <string name="launcher_short">Lanĉilo</string>
     <string name="file_manager_short">Dosieradministrilo</string>
     <string name="flashlight_short">Lanterno</string>
