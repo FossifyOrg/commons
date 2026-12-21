@@ -638,7 +638,7 @@
     <string name="password_protect_file_deletion">Protéger la suppression et le déplacement des fichiers par une identification</string>
     <string name="keep_last_modified">Conserver l\'ancienne date de modification lors des opérations sur les fichiers</string>
     <string name="show_info_bubble">Afficher une infobulle lors de l\'utilisation de la barre de défilement</string>
-    <string name="prevent_phone_from_sleeping">Empêcher la mise en veille lorsque l\'application est au premier plan</string>
+    <string name="prevent_phone_from_sleeping">Conserver l\'écran allumé</string>
     <string name="skip_delete_confirmation">Toujours ignorer la fenêtre de confirmation de suppression</string>
     <string name="enable_pull_to_refresh">Activer l\'actualisation par défilement depuis le haut de l\'écran</string>
     <string name="use_24_hour_time_format">Utiliser le format horaire 24 heures</string>
@@ -828,7 +828,9 @@
     <string name="sms_messenger_short">Messagerie SMS</string>
     <string name="thank_you_short">Merci</string>
     <string name="voice_recorder_short">Enregistreur vocal</string>
-    <string name="sideloaded_app"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020La version de votre application semble corrompue. Merci de télécharger la version originale <a href="%s">ici</a>.\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="sideloaded_app"><![CDATA[
+            La version de votre application semble corrompue. Merci de télécharger la version originale <a href="%s">ici</a>.
+        ]]></string>
     <string name="frequently_asked_questions">Foire aux questions</string>
     <string name="before_asking_question">Avant de poser une question, veuillez tout d\'abord consulter la</string>
     <string name="faq_1_title_commons">Comment se fait-il que je ne voie pas ce widget d\'application dans la liste des widgets ?</string>
@@ -968,7 +970,10 @@
     <string name="translation_bengali">Bengali</string>
     <string name="translation_breton">Breton</string>
     <string name="translation_hindi">Hindi</string>
-    <string name="faq_2_text_commons"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Oui bien sûr. Vous pouvez nous aider en partageant les applications ou en laissant des notes et commentaires positifs. Vous pouvez également nous aider en traduisant les applications dans une nouvelle langue, ou simplement en mettant à jour certaines traductions existantes.\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Le guide de traduction se trouve sur <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">ce site Web</a>, ou contactez-nous simplement à <a href="mailto:hello@fossify.org">hello@fossify.org</a> si vous avez des questions.\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="faq_2_text_commons"><![CDATA[
+            Oui bien sûr. Vous pouvez nous aider en partageant les applications ou en laissant des notes et commentaires positifs. Vous pouvez également nous aider en traduisant les applications dans une nouvelle langue, ou simplement en mettant à jour certaines traductions existantes.
+            Le guide de traduction se trouve sur <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">ce site Web</a>, ou contactez-nous simplement à <a href="mailto:hello@fossify.org">hello@fossify.org</a> si vous avez des questions.
+        ]]></string>
     <string name="translation_catalan">Catalan</string>
     <string name="translation_basque">Basque</string>
     <string name="translation_tamil">Tamil</string>
@@ -1014,7 +1019,9 @@
     <string name="select_font_file">Sélectionner le fichier de police de caractère…</string>
     <string name="invalid_font_file">Fichier de police de caractère invalide</string>
     <string name="badge_deprecated">(déprécié)</string>
-    <string name="purchase_thank_you"><![CDATA[Veuillez acheter <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> pour utiliser cette fonctionnalité et soutenir le développement. Merci !]]></string>
+    <string name="purchase_thank_you"><![CDATA[
+	Veuillez acheter <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> pour utiliser cette fonctionnalité et soutenir le développement. Merci !
+	]]></string>
     <string name="label_with_badge">%1$s %2$s</string>
     <string name="mammoth_title">Mammoth (convertisseur DOCX)</string>
     <string name="commonmark_title">CommonMark (analyseur Markdown)</string>
