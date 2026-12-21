@@ -636,7 +636,7 @@
     <string name="password_protect_file_deletion">Proteggi con password l\'eliminazione e lo spostamento dei file</string>
     <string name="keep_last_modified">Mantieni il vecchio valore di Ultima-modifica nelle operazioni sui file</string>
     <string name="show_info_bubble">Mostra un fumetto informativo durante il trascinamento della barra di scorrimento</string>
-    <string name="prevent_phone_from_sleeping">Impedisci allo schermo di spegnersi mentre l\'app è in primo piano</string>
+    <string name="prevent_phone_from_sleeping">Tieni lo schermo acceso</string>
     <string name="skip_delete_confirmation">Non chiedere mai la conferma di eliminazione</string>
     <string name="enable_pull_to_refresh">Attiva l\'aggiornamento dall\'alto</string>
     <string name="use_24_hour_time_format">Usa il formato 24 ore</string>
@@ -837,7 +837,7 @@
     <string name="faq_2_title_commons">Vorrei darti supporto, ma non posso donare del denaro. Posso fare dell\'altro?</string>
     <string name="faq_2_text_commons"><![CDATA[
             Sì, certo. Puoi spargere la voce sulle app o fornire feedback e valutazioni positive. Puoi anche contribuire a tradurre le app in una nuova lingua o ad aggiornare alcune traduzioni esistenti.
-            La guida alla traduzione è disponibile su <a href=https://github.com/FossifyOrg/General-Discussion#contributing-translations>questo sito</a>, oppure contattaci all\'indirizzo <a href=mailto:hello@fossify.org>hello@fossify.org</a> per qualsiasi domanda.
+            La guida alla traduzione è disponibile su <a href=https://github.com/FossifyOrg/General-Discussion#contributing-translations>questo sito</a>, oppure contattaci all'indirizzo <a href=mailto:hello@fossify.org>hello@fossify.org</a> per qualsiasi domanda.
         ]]></string>
     <string name="faq_3_title_commons">Ho eliminato dei file per errore, come posso recuperarli?</string>
     <string name="faq_3_text_commons">Purtroppo non si può. I file vengono eliminati subito dopo la richiesta di conferma, non c\'è nessun cestino disponibile.</string>
@@ -858,7 +858,7 @@
     <string name="development">Sviluppo</string>
     <string name="contributors_label"><![CDATA[
             Questo elenco contiene tutti coloro che hanno aiutato in modo significativo qualsiasi applicazione della suite Fossify, non solo questa. Le traduzioni sono gestite da volontari,
-            fateci sapere se volete aiutare anche voi. La guida alla traduzione si trova su <a href=https://github.com/FossifyOrg/General-Discussion#contributing-translations>questo sito</a>, oppure contattaci all\'indirizzo <a href=mailto:hello@fossify.org>hello@fossify.org</a> per qualsiasi domanda.
+            fateci sapere se volete aiutare anche voi. La guida alla traduzione si trova su <a href=https://github.com/FossifyOrg/General-Discussion#contributing-translations>questo sito</a>, oppure contattaci all'indirizzo <a href=mailto:hello@fossify.org>hello@fossify.org</a> per qualsiasi domanda.
             Grazie a tutti i collaboratori e agli altri sostenitori!
         ]]></string>
     <string name="translation_arabic">arabo</string>
