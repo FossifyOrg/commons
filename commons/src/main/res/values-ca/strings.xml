@@ -809,7 +809,7 @@
     <string name="thank_you">Gràcies</string>
     <string name="new_app"><![CDATA[
             Hola,<br><br>
-            només informar-vos que recentment s'ha publicat una aplicació nova:<br><br>
+            només informar-vos que recentment s\'ha publicat una aplicació nova:<br><br>
             <a href="%1$s">%2$s</a><br><br>
             <a href="%3$s">%4$s</a><br><br>
             <a href="%5$s">%6$s</a><br><br>
@@ -834,7 +834,7 @@
     <string name="thank_you_short">Gràcies</string>
     <string name="voice_recorder_short">Enregistrador de veu</string>
     <string name="sideloaded_app"><![CDATA[
-            Sembla que aquesta versió de l'aplicació està malmesa. Baixeu la versió original <a href="%s">aquí</a>.
+            Sembla que aquesta versió de l\'aplicació està malmesa. Baixeu la versió original <a href="%s">aquí</a>.
         ]]></string>
     <string name="frequently_asked_questions">Preguntes més freqüents</string>
     <string name="before_asking_question">Abans de fer una pregunta, primer llegiu les</string>
