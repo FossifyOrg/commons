@@ -523,8 +523,8 @@
         <item quantity="other">%d έτη</item>
     </plurals>
     <plurals name="seconds_before">
-        <item quantity="one">%d δευτερόλεπτο πρίν</item>
-        <item quantity="other">%d δευτερόλεπτα πρίν</item>
+        <item quantity="one">%d δευτερόλεπτο πριν</item>
+        <item quantity="other">%d δευτερόλεπτα πριν</item>
     </plurals>
     <plurals name="minutes_before">
         <item quantity="one">%d λεπτό πρίν</item>
@@ -886,7 +886,7 @@
     <string name="cryptocurrency">Κρυπτονομίσματα</string>
     <string name="invalid_font_file">Μη έγκυρο αρχείο γραμματοσειράς</string>
     <string name="select_font_file">Επιλογή αρχείου γραμματοσειράς…</string>
-    <string name="font_monospace">Σταθερό πλάτος κενού μεταξύ χαρακτήρων</string>
+    <string name="font_monospace">Σταθερό πλάτος χαρακτήρων</string>
     <string name="app_font">Γραμματοσειρά εφαρμογής</string>
     <string name="font">Γραμματοσειρά</string>
     <plurals name="files_saved">
