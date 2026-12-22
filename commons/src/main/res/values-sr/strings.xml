@@ -142,11 +142,11 @@
     <string name="rename_folder_root">Није могуће преименовати почетну фасциклу складишта</string>
     <string name="rename_folder_ok">Фасцикла је успешно преименована</string>
     <string name="renaming_folder">Мења се име фасцикле</string>
-    <string name="filename_cannot_be_empty">Назив фајла не може бити празно</string>
+    <string name="filename_cannot_be_empty">Назив фајла не може бити празан</string>
     <string name="filename_invalid_characters">Назив фајла садржи недозвољене карактере</string>
     <string name="filename_invalid_characters_placeholder">Назив фајла \'%s\' садржи недозвољене карактере</string>
     <string name="extension_cannot_be_empty">Тип фајла не може бити празан</string>
-    <string name="source_file_doesnt_exist">Изворни код фајла %s не постоји</string>
+    <string name="source_file_doesnt_exist">Изворни фајл %s не постоји</string>
     <string name="prepend_filenames">Додај текст пре имена фајла</string>
     <string name="append_filenames">Додај текст након имена фајла</string>
     <string name="simple_renaming">Једноставно преименовање</string>
@@ -414,7 +414,7 @@
     </plurals>
     <plurals name="minutes">
         <item quantity="one">%d минут</item>
-        <item quantity="few">%d минутa</item>
+        <item quantity="few">%d минута</item>
         <item quantity="other">%d минута</item>
     </plurals>
     <plurals name="hours">
@@ -424,7 +424,7 @@
     </plurals>
     <plurals name="days">
         <item quantity="one">%d дан</item>
-        <item quantity="few">%d данa</item>
+        <item quantity="few">%d дана</item>
         <item quantity="other">%d дана</item>
     </plurals>
     <plurals name="weeks">
@@ -443,7 +443,7 @@
         <item quantity="other">%d година</item>
     </plurals>
     <plurals name="in_seconds">
-        <item quantity="one">%d секунд</item>
+        <item quantity="one">%d секунду</item>
         <item quantity="few">%d секунде</item>
         <item quantity="other">%d секунди</item>
     </plurals>
@@ -459,12 +459,12 @@
     </plurals>
     <plurals name="in_days">
         <item quantity="one">%d дан</item>
-        <item quantity="few">%d данa</item>
+        <item quantity="few">%d дана</item>
         <item quantity="other">%d дана</item>
     </plurals>
     <plurals name="in_weeks">
         <item quantity="one">%d недељу</item>
-        <item quantity="few">%d недеља</item>
+        <item quantity="few">%d недеље</item>
         <item quantity="other">%d недеља</item>
     </plurals>
     <plurals name="in_months">
@@ -474,7 +474,7 @@
     </plurals>
     <plurals name="in_years">
         <item quantity="one">%d годину</item>
-        <item quantity="few">%d година</item>
+        <item quantity="few">%d године</item>
         <item quantity="other">%d година</item>
     </plurals>
     <plurals name="seconds_before">
