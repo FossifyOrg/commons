@@ -835,7 +835,7 @@
     <string name="thank_you">Děkujeme</string>
     <string name="new_app"><![CDATA[
             Dobrý den,<br><br>
-            chtěli bychom vám oznámit, že byly nedávny zveřejněny nové aplikace:<br><br>
+            chtěli bychom vám oznámit, že byly nedávno zveřejněny nové aplikace:<br><br>
             <a href="%1$s">%2$s</a><br><br>
             <a href="%3$s">%4$s</a><br><br>
             <a href="%5$s">%6$s</a><br><br>
@@ -1009,7 +1009,7 @@
     <string name="allow_alarm_sleep_timer">Musíte aplikaci povolit přístup k interním budíkům, jinak nemůže vypnout aplikaci po časovači spánku.</string>
     <string name="website">Webové stránky</string>
     <string name="purchase_thank_you"><![CDATA[
-            Pro použití této funkce si prosíme zakupte <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Poděkování Fossify</a> a podpořte vývoj. Děkujeme!
+            Pro použití této funkce si prosím zakupte <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Poděkování Fossify</a> a podpořte vývoj. Děkujeme!
                 ]]></string>
     <string name="contributors_label"><![CDATA[
             Tento seznam obsahuje všechny, kteří významněji pomohli u jakékoli aplikace ze sady Fossify, nejen u této. Překlady jsou spravovány dobrovolníky,
