@@ -14,7 +14,6 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.media.RingtoneManager
 import android.net.Uri
-import android.os.Build
 import android.os.Environment
 import android.os.Handler
 import android.os.Looper
@@ -31,7 +30,6 @@ import android.view.WindowManager
 import android.view.inputmethod.InputMethodManager
 import android.widget.EditText
 import android.widget.Toast
-import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AlertDialog
 import androidx.biometric.BiometricPrompt
 import androidx.biometric.auth.AuthPromptCallback
@@ -194,7 +192,6 @@ fun BaseSimpleActivity.isShowingSAFDialogSdk30(path: String, showRationale: Bool
     }
 }
 
-@RequiresApi(Build.VERSION_CODES.R)
 private fun BaseSimpleActivity.openDocumentTreeSdk30(path: String) {
     Intent(Intent.ACTION_OPEN_DOCUMENT_TREE).apply {
         putExtra(EXTRA_SHOW_ADVANCED, true)
