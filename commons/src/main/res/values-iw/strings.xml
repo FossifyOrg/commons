@@ -579,7 +579,7 @@
     <string name="zip4j_title">Zip4j (דחיסה וחילוץ ZIP)</string>
     <string name="pro_app_refund">זכור שאם תסיר כל אפליקציה בתשלום בתוך שעתיים, תקבל החזר כספי אוטומטי. אם תרצה החזר בכל עת מאוחר יותר, פשוט צור איתנו קשר בכתובת hello@fossify.org ותקבל אותו. זה מקל על ההתנסות :)</string>
     <string name="before_asking_question_read_faq">לפני שאתה שואל שאלה, אנא בדוק את הגדרות האפליקציה וקרא תחילה את השאלות הנפוצות. אולי הפתרון נמצא שם.</string>
-    <string name="donate_short">כיף לך להשתמש ביישומים של Fossify? אפשר לתמוך בפיתוח היישומים נטולי הפרסומות שלנו בעזרת רכישת „&lt;a href=\"https://play.google.com/store/apps/details?id=org.fossify.thankyou\"&gt;הוקרת תודה ל־Fossify&lt;/a&gt;”. התרומה גם תוסיף את האפשרות להשתמש גופנים מותאמים אישית ולסנכרן את העדפות הסגנון בין יישומי Fossify. תודה רבה על התמיכה!</string>
+    <string name="donate_short">כיף לך להשתמש ביישומים של Fossify? אפשר לתמוך בפיתוח היישומים נטולי הפרסומות שלנו בעזרת רכישת „&lt;a href=\"https://play.google.com/store/apps/details?id=org.fossify.thankyou\"&gt;הוקרת תודה ל־Fossify&lt;/a&gt;”. התרומה גם תוסיף את האפשרות להשתמש בגופנים מותאמים אישית ולסנכרן את העדפות הסגנון בין יישומי Fossify. תודה רבה על התמיכה!</string>
     <string name="translation_belarusian">בלארוסית</string>
     <string name="glide_title">Glide (טעינה ושמירת תמונות במטמון)</string>
     <string name="gesture_views_title">Gesture Views (תמונות ניתנות להגדלה)</string>
@@ -1002,7 +1002,7 @@
             אפשר ליצור איתנו קשר אם מעניין אותך לעזור גם. המדריך לתרגום נמצא ב<a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">אתר זה</a>, או שאפשר פשוט ליצור איתנו קשר בכתובת <a href="mailto:hello@fossify.org">hello@fossify.org</a> אם יש שאלות.
             תודה לכל התורמים ולתומכים אחרים!
         ]]></string>
-    <string name="requires_fossify_thank_you">דורש „הוקרת תודה ב־Fossify”</string>
+    <string name="requires_fossify_thank_you">דורש „הוקרת תודה ל־Fossify”</string>
     <string name="evalex_title">EvalEx (הערכה של ביטויים מתמטיים)</string>
     <plurals name="files_saved">
         <item quantity="one">הקובץ נשמר בהצלחה</item>
