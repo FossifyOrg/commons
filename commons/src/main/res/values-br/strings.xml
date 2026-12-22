@@ -9,7 +9,7 @@
         <item quantity="one">%d devezh</item>
         <item quantity="two">%d zevezh</item>
         <item quantity="few">%d devezh</item>
-        <item quantity="many">%d devezh</item>
+        <item quantity="many">%d a zevezhioù</item>
         <item quantity="other">%d devezh</item>
     </plurals>
     <plurals name="weeks">
@@ -36,7 +36,7 @@
         <item quantity="one">%d devezh a-raok</item>
         <item quantity="two">%d zevezh a-raok</item>
         <item quantity="few">%d devezh a-raok</item>
-        <item quantity="many">%d devezh a-raok</item>
+        <item quantity="many">%d a zevezhioù a-raok</item>
         <item quantity="other">%d devezh a-raok</item>
     </plurals>
     <plurals name="by_minutes">
@@ -305,7 +305,7 @@
     <string name="remove_from_favorites">Dilemel diwar ar re garetañ</string>
     <string name="search_in_placeholder">Klask e %s</string>
     <string name="type_2_characters">Skrivañ 2 arouezenn da nebeutañ evit kregiñ da glask.</string>
-    <string name="show_search">Diskouez ur varenn glask</string>
+    <string name="show_search">Diskouez ur varrenn glask</string>
     <string name="search_contacts">Klask darempredoù</string>
     <string name="search_favorites">Klask em re garetañ</string>
     <string name="search_apps">Klask arloadoù</string>
@@ -340,7 +340,7 @@
     <string name="allow_notifications_incoming_messages">Ret eo deoc\'h aotren an arload da gas kemennoù, mod-all n\'hallo ket diskouez ar c\'hemennadennoù resevet.</string>
     <string name="allow_location_permission">Ret eo deoc\'h aotren an arload da anavezout ho lec\'hiadur, mod-all ne oaro ket.</string>
     <string name="allow_alarm_scheduled_messages">Ret eo deoc\'h aotren an arload da implijout an alarmoù diabarzh, mod-all n\'hallo ket steuñviñ kemennadennoù.</string>
-    <string name="allow_alarm_sleep_timer">Ret eo deoc\'h aotren an arload da implijout an alarmoù diabarzh, mod-all n\'hallo en em lazhañ e fin ar munuter kousk.</string>
+    <string name="allow_alarm_sleep_timer">Ret eo deoc\'h aotren an arload da implijout an alarmoù diabarzh, mod-all n\'hallo ket en em lazhañ e fin ar munuter kousk.</string>
     <string name="grant_permission">Reiñ an aotre</string>
     <string name="permission_required">Aotre rekis</string>
     <string name="rename_file">Adenvel ar restr</string>
@@ -442,14 +442,14 @@
         <item quantity="one">%d devezh</item>
         <item quantity="two">%d zevezh</item>
         <item quantity="few">%d devezh</item>
-        <item quantity="many">%d devezh</item>
+        <item quantity="many">%d a zevezhioù</item>
         <item quantity="other">%d devezh</item>
     </plurals>
     <plurals name="by_days">
         <item quantity="one">%d devezh</item>
         <item quantity="two">%d zevezh</item>
         <item quantity="few">%d devezh</item>
-        <item quantity="many">%d devezh</item>
+        <item quantity="many">%d a zevezhioù</item>
         <item quantity="other">%d devezh</item>
     </plurals>
     <string name="during_day_at_hh_mm">E-pad an deiz da hh:mm</string>
