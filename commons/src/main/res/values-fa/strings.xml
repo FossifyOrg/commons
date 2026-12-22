@@ -550,7 +550,7 @@
     <string name="block_hidden_calls">مسدود کردن تماس ها از شماره های پنهان</string>
     <string name="block_unknown_messages">مسدود کردن پیامک ها از شماره تلفن هایی که در لیست مخاطبین وجود ندارند</string>
     <string name="block_hidden_messages">مسدود کردن پیام ها از شماره های مخفی</string>
-    <string name="add_blocked_number_helper_text">یک پیش شماره یا الگوی عددی (مانند 9850003107526+ یا Filimo) وارد کنید تا تمام تماس ها و پیام ها از شماره هایی که با الگوی وارد شده تطابق دارند، مسدود شوند</string>
+    <string name="add_blocked_number_helper_text">شماره یا الگویی (مانند ⁦*12345*⁩ یا ⁦+1*8888⁩) وارد کنید تا همهٔ تماس‌ها و پیام‌های دریافتی از شماره‌های مطابق با آن مسدود شوند.</string>
     <string name="must_make_default_dialer">شما باید این برنامه را به عنوان شماره گیر پیش فرض دستگاه انتخاب کنید تا بتوانید از امکانات مسدود کننده تماس استفاده کنید.</string>
     <string name="unblock_contact">رفع مسدودی مخاطب</string>
     <string name="unblock_contact_fail">نمی توان مخاطب موردنظر را از لیست شماره های مسدود شده خارج کرد</string>
