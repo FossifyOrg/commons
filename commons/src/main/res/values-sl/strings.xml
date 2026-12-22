@@ -629,7 +629,7 @@
     <string name="password_protect_file_deletion">Z geslom zaščiti brisanje in premikanje datotek</string>
     <string name="keep_last_modified">Obdrži stare vrednosti atributa zadnjič spremenjeno</string>
     <string name="show_info_bubble">Prikaži info mehurček pri premikanju drsnika</string>
-    <string name="prevent_phone_from_sleeping">Prepreči prehod v stanje mirovanja, dokler je aplikacija v ospredju</string>
+    <string name="prevent_phone_from_sleeping">Ohrani vklopljen zaslon</string>
     <string name="skip_delete_confirmation">Vedno preskoči potrditev brisanja</string>
     <string name="enable_pull_to_refresh">Omogočite poteg iz vrha za ponovno nalaganje</string>
     <string name="use_24_hour_time_format">Uporabljaj 24-urni format</string>
@@ -786,15 +786,7 @@
     <string name="read_it">Preberite</string>
     <string name="read_faq">Preberi pogosta vprašanja</string>
     <string name="thank_you">Hvala</string>
-    <string name="new_app"><![CDATA[
-            Pozdravljeni,<br><br>
-            želimo vam sporočiti, da smo pred kratkim objavili novo aplikacijo:<br><br>
-            <a href="%1$s">%2$s</a><br><br>
-            <a href="%3$s">%4$s</a><br><br>
-            <a href="%5$s">%6$s</a><br><br>
-            Prenesete jo lahko s klikom na naslov.<br><br>
-            Hvala
-        ]]></string>
+    <string name="new_app"><![CDATA["Pozdravljeni,<br><br>\n            želimo vam sporočiti, da smo pred kratkim objavili novo aplikacijo:<br><br>\n            <a href=\"%1$s\">%2$s</a><br><br>\n            <a href=\"%3$s\">%4$s</a><br><br>\n            <a href=\"%5$s\">%6$s</a><br><br>\n            Prenesete jo lahko s klikom na naslov.<br><br>\n            Hvala"]]></string>
     <string name="app_launcher_short">Zaganjalnik aplikacij</string>
     <string name="calculator_short">Kalkulator</string>
     <string name="calendar_short">Koledar</string>
@@ -813,9 +805,7 @@
     <string name="sms_messenger_short">SMS sporočila</string>
     <string name="thank_you_short">Hvala</string>
     <string name="voice_recorder_short">Snemalnik</string>
-    <string name="sideloaded_app"><![CDATA[
-            Izgleda, da je vaša verzija aplikacije pokvarjena. Prosimo naložite originalno verzijo od <a href="%s">tukaj</a>.
-        ]]></string>
+    <string name="sideloaded_app"><![CDATA[Izgleda, da je vaša verzija aplikacije pokvarjena. Prosimo naložite originalno verzijo od <a href="%s">tukaj</a>.]]></string>
     <string name="frequently_asked_questions">Pogosta vprašanja</string>
     <string name="before_asking_question">Preden postavite vprašanje, preberite</string>
     <string name="faq_1_title_commons">Zakaj aplikacije ne vidim na seznamu pripomočkov?</string>
@@ -938,9 +928,7 @@
     <string name="exif">EXIF</string>
     <string name="apply_to_all_apps">Uporabi temo za vse aplikacije Fossify</string>
     <string name="app_icon_color_warning">Pozor: Nekateri zaganjalniki morda ne bodo pravilno prilagodili ikon aplikacij. Če ikona izgine, poskusite zagnati aplikacijo prek trgovine Google Play ali pripomočka, če je na voljo. Po zagonu obnovite privzeto zeleno barvo ikone #106D1F. V skrajnih primerih bo morda potrebna ponovna namestitev aplikacije.</string>
-    <string name="purchase_thank_you"><![CDATA[ 
-            Za uporabo te funkcije kupite aplikacijo <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> in tako podprite razvoj projekta Fossify.  Hvala!
-        ]]></string>
+    <string name="purchase_thank_you"><![CDATA[Za uporabo te funkcije kupite aplikacijo <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> in tako podprite razvoj projekta Fossify. \u0020Hvala!]]></string>
     <string name="allow_access_more_media">Dovoli dostop do več medijev</string>
     <string name="show_line_numbers">Prikaži številke vrstic</string>
     <string name="hide_line_numbers">Skrij številke vrstic</string>
@@ -1009,16 +997,9 @@
     <string name="cryptocurrency">Kriptovalute</string>
     <string name="badge_deprecated">(zastarelo)</string>
     <string name="label_with_badge">%1$s %2$s</string>
-    <string name="faq_2_text_commons"><![CDATA[
-            Da, seveda. Lahko širite glas o aplikacijah ali podate dobre povratne informacije in ocene. Pomagate lahko tudi s prevajanjem aplikacij v nov jezik ali pa preprosto posodobite nekatere obstoječe prevode.
-            Vodnik za prevajanje je na <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">tej spletni strani</a> ali pa nas preprosto kontaktirajte na <a href="mailto:hello@fossify.org">hello@fossify.org</a>, če imate kakršna koli vprašanja.
-        ]]></string>
+    <string name="faq_2_text_commons"><![CDATA[Da, seveda. Lahko širite glas o aplikacijah ali podate dobre povratne informacije in ocene. Pomagate lahko tudi s prevajanjem aplikacij v nov jezik ali pa preprosto posodobite nekatere obstoječe prevode.\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Vodnik za prevajanje je na <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">tej spletni strani</a> ali pa nas preprosto kontaktirajte na <a href="mailto:hello@fossify.org">hello@fossify.org</a>, če imate kakršna koli vprašanja.]]></string>
     <string name="faq_6_text_commons">Do te težave pride, če vaš zaganjalnik ne podpira v celoti prilagajanja ikon. Poskusite zagnati aplikacijo prek trgovine Google Play ali pripomočka, če je na voljo. Po zagonu obnovite privzeto zeleno barvo ikone #106D1F. V skrajnih primerih bo morda potrebna ponovna namestitev aplikacije.</string>
-    <string name="contributors_label"><![CDATA[
-            Ta seznam vsebuje vse, ki so opazno pomagali kateri koli aplikaciji v paketu Fossify, ne le tej. Prevode opravljajo prostovoljci,
-            sporočite nam, če želite pomagati tudi vi. Vodnik za prevajanje je na <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">tej spletni strani</a> ali pa nas preprosto kontaktirajte na <a href="mailto:hello@fossify.org">hello@fossify.org</a>, če imate kakršna koli vprašanja.
-            Hvala vsem sodelujočim in drugim podpornikom!
-        ]]></string>
+    <string name="contributors_label"><![CDATA[Ta seznam vsebuje vse, ki so opazno pomagali kateri koli aplikaciji v paketu Fossify, ne le tej. Prevode opravljajo prostovoljci,\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020sporočite nam, če želite pomagati tudi vi. Vodnik za prevajanje je na <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">tej spletni strani</a> ali pa nas preprosto kontaktirajte na <a href="mailto:hello@fossify.org">hello@fossify.org</a>, če imate kakršna koli vprašanja.\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Hvala vsem sodelujočim in drugim podpornikom!]]></string>
     <string name="translation_arabic">Arabščina</string>
     <string name="translation_azerbaijani">Azerbajdžanščina</string>
     <string name="translation_belarusian">Beloruščina</string>
