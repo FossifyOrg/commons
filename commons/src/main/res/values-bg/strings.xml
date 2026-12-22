@@ -593,7 +593,7 @@
     <string name="password_protect_file_deletion">Защитаване с парола премахване и преместване на файлове</string>
     <string name="keep_last_modified">Запазване на датата на промяна при действие с файлове</string>
     <string name="show_info_bubble">Балон с информация при влачене на плъзгача на елементите</string>
-    <string name="prevent_phone_from_sleeping">Без заспиване на устройството докато приложението е на преден план</string>
+    <string name="prevent_phone_from_sleeping">Без изключване на екрана</string>
     <string name="skip_delete_confirmation">Пропускане на потвърждението при премахване</string>
     <string name="enable_pull_to_refresh">Издърпване на горния край на екрана обновява списъка</string>
     <string name="use_24_hour_time_format">24-часов формат на времето</string>
