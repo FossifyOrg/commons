@@ -107,4 +107,5 @@
     <string name="anniversary">Jubileum</string>
     <string name="home">Heim</string>
     <string name="mobile">Mobil</string>
+    <string name="excluded">(utelatne)</string>
 </resources>
