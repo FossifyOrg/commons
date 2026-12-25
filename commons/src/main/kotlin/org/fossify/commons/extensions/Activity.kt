@@ -1098,6 +1098,12 @@ private fun BaseSimpleActivity.renameCasually(
 ) {
     val oldFile = File(oldPath)
     val newFile = File(newPath)
+    if (!oldPath.equals(newPath, true) && newFile.exists()) {
+        toast(R.string.name_taken)
+        callback?.invoke(false, Android30RenameFormat.NONE)
+        return
+    }
+
     val tempFile = try {
         createTempFile(oldFile) ?: return
     } catch (exception: Exception) {
@@ -1137,8 +1143,8 @@ private fun BaseSimpleActivity.renameCasually(
     }
 
     val oldToTempSucceeds = oldFile.renameTo(tempFile)
-    val tempToNewSucceeds = tempFile.renameTo(newFile)
-    if (oldToTempSucceeds && tempToNewSucceeds) {
+    val tempToNewSucceeds = oldToTempSucceeds && tempFile.renameTo(newFile)
+    if (tempToNewSucceeds) {
         if (newFile.isDirectory) {
             updateInMediaStore(oldPath, newPath)
             rescanPath(newPath) {
@@ -1164,9 +1170,13 @@ private fun BaseSimpleActivity.renameCasually(
                 }
             }
         }
+    } else if (oldToTempSucceeds) {
+        // the temporary file is the only copy now, so give it its old name back
+        tempFile.renameTo(oldFile)
+        toast(R.string.unknown_error_occurred)
+        callback?.invoke(false, Android30RenameFormat.NONE)
     } else {
         tempFile.delete()
-        newFile.delete()
         if (isRPlus()) {
             // if we are renaming multiple files at once, we should give the Android 30+ permission dialog all uris together, not one by one
             if (isRenamingMultipleFiles) {
