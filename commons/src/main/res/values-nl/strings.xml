@@ -969,4 +969,8 @@
     <string name="rate_app_prompt">Bevalt de app goed? Geef dan een beoordeling op Google Play.</string>
     <string name="donation_prompt">Bevalt Fossify? Overweeg dan om de ontwikkeling te steunen.</string>
     <string name="zip4j_title">Zip4j (ZIP comprimeren en decomprimeren)</string>
+    <string name="joda_title">Yodatijd (Javadatumvervanging)</string>
+    <string name="stetho_title">Stetho (databasedebugging)</string>
+    <string name="photoview_title">PhotoView (zoombare GIF\'s)</string>
+    <string name="cropper_title">Android Image Cropper (afbeeldingen uitsnijden en roteren)</string>
 </resources>
