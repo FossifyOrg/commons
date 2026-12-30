@@ -1062,13 +1062,13 @@
         <item quantity="many">Súbory boli úspešne uložené</item>
         <item quantity="other">Súbory boli úspešne uložené</item>
     </plurals>
-    <string name="enables_more_customization">Povolí viac prispôspbenia</string>
+    <string name="enables_more_customization">Ponúka viac možností prispôsobenia</string>
     <string name="font">Font</string>
     <string name="app_font">Font aplikácie</string>
     <string name="font_monospace">Monospace</string>
-    <string name="rate_app_prompt">Páči sa vám aplikácia? Ohodnoťte ju prosím,na Google Play.</string>
+    <string name="rate_app_prompt">Páči sa vám aplikácia? Ohodnoťte ju, prosím, na Google Play.</string>
     <string name="donation_prompt">Ak radi používate túto aplikáciu, zvážte prosím podporu vývoja Fossify.</string>
-    <string name="badge_deprecated">Odstránenie funkcie</string>
+    <string name="badge_deprecated">(zastarané)</string>
     <string name="label_with_badge">%1$s %2$s</string>
     <string name="translation_latvian">Lotyština</string>
 </resources>
