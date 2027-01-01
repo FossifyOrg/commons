@@ -1109,4 +1109,5 @@
     <string name="commons_csv_title">Apache Commons CSV (parsálaí CSV)</string>
     <string name="donation_prompt">Má bhaineann tú taitneamh as an aip seo a úsáid, smaoinigh le do thoil ar thacú le forbairt Fossify.</string>
     <string name="rate_app_prompt">Ag baint taitnimh as an aip? Déan í a rátáil ar Google Play, le do thoil.</string>
+    <string name="exact_math_title">Fossify Exact Math (uimhríocht chruinn)</string>
 </resources>
