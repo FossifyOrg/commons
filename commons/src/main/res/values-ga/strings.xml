@@ -29,7 +29,7 @@
     <string name="password_protect_file_deletion">Pasfhocal a chosaint scriosadh comhad agus ag gluaiseacht</string>
     <string name="keep_last_modified">Coinnigh seanluach modhnaithe deiridh ag oibríochtaí comhaid</string>
     <string name="show_info_bubble">Taispeáin bolgán eolais ag míreanna scrollaithe trí tharraingt scrollbharra</string>
-    <string name="prevent_phone_from_sleeping">Cosc a chur ar an bhfón ó chodladh agus an aip sa tulra</string>
+    <string name="prevent_phone_from_sleeping">Coinnigh an scáileán ar siúl</string>
     <string name="skip_delete_confirmation">Ná bac leis an dialóg dheimhnithe scrios i gcónaí</string>
     <string name="enable_pull_to_refresh">Cumasaigh tarraingt le hathnuachan ón mbarr</string>
     <string name="use_24_hour_time_format">Úsáid formáid ama 24 uair an chloig</string>
@@ -605,7 +605,7 @@
     <string name="anniversary">Comóradh</string>
     <string name="home">Baile</string>
     <string name="record_video">Físeán taifead</string>
-    <string name="updating">Á nuashonrú…</string>
+    <string name="updating">Ag nuashonrú…</string>
     <string name="work">Saothar</string>
     <string name="mobile">Fón póca</string>
     <string name="main_number">Príomh-</string>
@@ -963,12 +963,12 @@
     <string name="donate_short">An dtaitníonn Fossify leat? Tacaigh le forbairt ár n-aipeanna gan fógraí trí &lt;a href=\"https://play.google.com/store/apps/details?id=org.fossify.thankyou\"&gt;Fossify Thank You&lt;/a&gt; a cheannach. Cuirfidh sé ar do chumas clónna saincheaptha a úsáid agus socruithe saincheaptha a roinnt idir aipeanna Fossify chomh maith. Go raibh maith agat as do thacaíocht!</string>
     <string name="new_app"><![CDATA["\n            Haigh,<br><br>\n            ag cur in iúl duit go bhfuil roinnt aipeanna nua eisithe le déanaí:<br><br>\n            <a href=\"%1$s\">%2$s</a><br><br>\n            <a href=\"%3$s\">%4$s</a><br><br>\n            <a href=\"%5$s\">%6$s</a><br><br>\n            Is féidir leat iad a íoslódáil trí bhrú ar a dteidil nó a ndeilbhíní.<br><br>\n            Go raibh maith agat\n"]]></string>
     <string name="sideloaded_app"><![CDATA[
-            Tá an chuma ar an scéal go bhfuil leagan do aipe truaillithe. Íoslódáil an bunleagan <a href="%s">anseo</a>, le do thoil.
+           Tá an chuma ar an scéal go bhfuil leagan d’aipe truaillithe. Íoslódáil an leagan bunaidh <a href="%s">anseo</a>, le do thoil.
         ]]></string>
     <string name="faq_2_text_commons"><![CDATA[
             Sea, ar ndóigh. Is féidir leat an scéal a scaipeadh faoi na haipeanna nó aiseolas agus rátálacha maithe a thabhairt. Is féidir leat cabhrú freisin trí na haipeanna a aistriú go teanga nua, nó trí aistriúcháin atá ann cheana a nuashonrú. 
             Tá an treoir maidir le haistriúchán le fáil ar <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">an suíomh gréasáin seo</a>, nó is féidir leat teagmháil a dhéanamh linn ag <a href="mailto:hello@fossify.org">hello@fossify.org</a> má tá aon cheist agat. 
-            ]]></string>
+        ]]></string>
     <string name="contributors_label"><![CDATA[
             Tá gach duine ar an liosta seo a chabhraigh go suntasach le haon aip i sraith Fossify, ní hamháin leis an gceann seo. Is oibrithe deonacha a dhéanann an obair aistriúcháin;
             cuir in iúl dúinn má tá fonn ort cabhrú freisin. Tá an treoir aistriúcháin le fáil ar <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">an suíomh gréasáin seo</a>, nó is féidir leat teagmháil a dhéanamh linn ag <a href="mailto:hello@fossify.org">hello@fossify.org</a> má tá ceisteanna ar bith agat. 
@@ -993,8 +993,8 @@
         <item quantity="other">%d míreanna á scriosadh</item>
     </plurals>
     <string name="purchase_thank_you"><![CDATA[
-            Ceannaigh <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> chun an ghné seo a úsáid agus tacú leis an bhforbairt. Go raibh maith agat! 
-            ]]></string>
+            Ceannaigh <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> e do thoil, chun an ghné seo a úsáid agus tacú leis an bhforbairt. Go raibh maith agat!
+        ]]></string>
     <string name="faq_9_text_commons">Tá bealaí éagsúla ann chun é sin a dhéanamh. Tá an chéad cheann ag tosú ar an modh roghnúcháin trí mhír amháin a bhrú le fada, ansin cliceáil gearr ar dhaoine eile chun iad a roghnú. Tá an dara bealach cosúil le míreanna a roghnú ar ríomhairí pearsanta le luch, ach tús a chur leis an modh roghnúcháin trí mhír amháin a bhrú le fada, ansin le do mhéar fós síos tarraing é thar mhíreanna eile le roghnú. Is é an tríú bealach chun míreanna iolracha a roghnú ná mír amháin a bhrú le fada, ansin brú fada ar cheann eile agus roghnaítear gach rud idir eatarthu. Más mian leat gach mír a roghnú, brúigh mír amháin le fada, ansin cliceáil ar an gcuntar míre roghnaithe ag an gcúinne ag barr na láimhe clé. Roghnóidh sé sin gach rud nó díroghnaigh é.</string>
     <string name="faq_10_title_commons">Cheannaigh mé an aip, ach ní féidir liom é a íoslódáil ar ghléas eile.</string>
     <string name="faq_10_text_commons">Bain triail as do thaisce app Google Play a ghlanadh agus do ghléas a atosú. Tá sé roinnt glitch Google Play, nach bhfuil baint i ndáiríre leis an app féin.</string>
