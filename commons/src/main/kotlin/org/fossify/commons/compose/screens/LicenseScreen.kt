@@ -28,6 +28,7 @@ import org.fossify.commons.helpers.LICENSE_CROPPER
 import org.fossify.commons.helpers.LICENSE_ESPRESSO
 import org.fossify.commons.helpers.LICENSE_EVALEX
 import org.fossify.commons.helpers.LICENSE_EVENT_BUS
+import org.fossify.commons.helpers.LICENSE_EXACT_MATH
 import org.fossify.commons.helpers.LICENSE_EXOPLAYER
 import org.fossify.commons.helpers.LICENSE_FILTERS
 import org.fossify.commons.helpers.LICENSE_GESTURE_VIEWS
@@ -231,6 +232,12 @@ private fun LicenseScreenPreview() {
                     R.string.commons_csv_title,
                     R.string.commons_csv_text,
                     R.string.commons_csv_url
+                ),
+                License(
+                    LICENSE_EXACT_MATH,
+                    R.string.exact_math_title,
+                    R.string.exact_math_text,
+                    R.string.exact_math_url
                 )
             ).toImmutableList()
         ) {
