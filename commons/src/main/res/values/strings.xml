@@ -1114,6 +1114,7 @@
     <string name="commonmark_title">CommonMark (Markdown parser)</string>
     <string name="jsoup_title">jsoup (HTML parser)</string>
     <string name="commons_csv_title">Apache Commons CSV (CSV parser)</string>
+    <string name="exact_math_title">Fossify Exact Math (exact arithmetic)</string>
 
     <!-- Trial -->
     <string name="trial_expired">Trial expired</string>

@@ -22,6 +22,7 @@ import org.fossify.commons.helpers.LICENSE_CROPPER
 import org.fossify.commons.helpers.LICENSE_ESPRESSO
 import org.fossify.commons.helpers.LICENSE_EVALEX
 import org.fossify.commons.helpers.LICENSE_EVENT_BUS
+import org.fossify.commons.helpers.LICENSE_EXACT_MATH
 import org.fossify.commons.helpers.LICENSE_EXOPLAYER
 import org.fossify.commons.helpers.LICENSE_FILTERS
 import org.fossify.commons.helpers.LICENSE_GESTURE_VIEWS
@@ -151,6 +152,7 @@ class LicenseActivity : BaseComposeActivity() {
         License(LICENSE_MAMMOTH, R.string.mammoth_title, R.string.mammoth_text, R.string.mammoth_url),
         License(LICENSE_COMMONMARK, R.string.commonmark_title, R.string.commonmark_text, R.string.commonmark_url),
         License(LICENSE_JSOUP, R.string.jsoup_title, R.string.jsoup_text, R.string.jsoup_url),
-        License(LICENSE_COMMONS_CSV, R.string.commons_csv_title, R.string.commons_csv_text, R.string.commons_csv_url)
+        License(LICENSE_COMMONS_CSV, R.string.commons_csv_title, R.string.commons_csv_text, R.string.commons_csv_url),
+        License(LICENSE_EXACT_MATH, R.string.exact_math_title, R.string.exact_math_text, R.string.exact_math_url)
     )
 }
