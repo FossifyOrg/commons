@@ -946,4 +946,5 @@
     <string name="commons_csv_title">Apache Commons CSV（CSV 解析器）</string>
     <string name="rate_app_prompt">喜欢这款应用吗？请在 Google Play 上为它评分。</string>
     <string name="donation_prompt">如果您喜欢使用这款应用，请考虑支持 Fossify 的开发。</string>
+    <string name="exact_math_title">Fossify 精确数学（精确算术）</string>
 </resources>

@@ -984,4 +984,5 @@
     <string name="commons_csv_title">Apache Commons CSV (CSV-Parser)</string>
     <string name="rate_app_prompt">Gefällt dir die App? Dann bewerte sie bitte bei Google Play.</string>
     <string name="donation_prompt">Wenn dir diese App gefällt, würden wir uns freuen, wenn du die Entwicklung von Fossify unterstützt.</string>
+    <string name="exact_math_title">Fossify Exact Math (exakte Arithmetik)</string>
 </resources>

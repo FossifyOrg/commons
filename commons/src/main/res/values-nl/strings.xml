@@ -973,4 +973,5 @@
     <string name="stetho_title">Stetho (databasedebugging)</string>
     <string name="photoview_title">PhotoView (zoombare GIF\'s)</string>
     <string name="cropper_title">Android Image Cropper (afbeeldingen uitsnijden en roteren)</string>
+    <string name="exact_math_title">Fossify Exact Math (exacte rekenkunde)</string>
 </resources>

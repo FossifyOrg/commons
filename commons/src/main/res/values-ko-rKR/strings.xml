@@ -965,4 +965,5 @@
     <string name="developer_description">광고와 불필요한 권한 없이 사용자 지정 가능한 위젯을 제공하는 간단한 오픈 소스 Android 앱 모음입니다.</string>
     <string name="rate_app_prompt">앱이 마음에 드시나요? Google Play 평점을 남겨주세요.</string>
     <string name="donation_prompt">이 앱이 마음에 드셨다면, Fossify 개발에 대한 지원을 고려해 주세요.</string>
+    <string name="exact_math_title">Fossify Exact Math(정확한 산술 연산)</string>
 </resources>
